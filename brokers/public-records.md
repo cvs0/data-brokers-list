@@ -2,7 +2,7 @@
 
 Court, voter, property, and other public-record aggregators. Taking a profile off one of these sites does not seal the official record.
 
-108 entries. Link responses were checked on 2026-10-01 unless a note says otherwise.
+109 entries. Link responses were checked on 2026-10-01 unless a note says otherwise.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |
@@ -54,6 +54,7 @@ Court, voter, property, and other public-record aggregators. Taking a profile of
 | SBA Loan Data | https://www.sbaloandata.org/privacy | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
 | SealedRecords | https://www.sealedrecords.net | Published privacy-request URL is the site root. Confirm a request form is on the page before sending information. Email: support@sealedrecords.net. Web form. |
 | SearchPublicRecords | https://www.searchpublicrecords.com/help-center/privacy-requests | Web form + CAPTCHA + email verification. Open-dataset difficulty: moderate. |
+| Societe.com | https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html | French company-information site that publishes registry data on French companies and their directors (dirigeants). The personal data protection policy at this URL says the site collects data from public sources such as the SIRENE register and INPI, and describes the rights of access, correction, objection and erasure. Checked 2026-12-21: the page answered HTTP 200. No request was submitted. |
 | StateRecords.org network (alabamacourtrecords.us) | https://alabamacourtrecords.us/optout/ | Opt-out or consumer privacy-request page. Email: privacy@courtrecords.us. |
 | StateRecords.org network (alaskacourtrecords.us) | https://alaskacourtrecords.us/optout/ | Opt-out or consumer privacy-request page. Email: privacy@courtrecords.us. |
 | StateRecords.org network (arizonacourtrecords.us) | https://arizonacourtrecords.us/optout/ | Opt-out or consumer privacy-request page. Email: privacy@courtrecords.us. |

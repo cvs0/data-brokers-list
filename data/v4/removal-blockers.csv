@@ -74,17 +74,20 @@ buzzfile,Buzzfile,buzzfile.com,marketing,alive,captcha_form,Removal form is behi
 catalina-marketing-corporation,Catalina Marketing Corporation,catalina.com,marketing,alive,phone,The only published channel is a phone number,,,,true,,,,phone
 cause-iq,Cause IQ,causeiq.com,marketing,alive,phone_postal,Phone and a mailing address are the only channels,,,,true,,,,postal_mail;phone
 common-room-inc,"Common Room, Inc.",commonroom.io,marketing,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
+complete-mailing-lists,Complete Mailing Lists,completemailinglists.com,marketing,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,,,,info@completemailinglists.com,email;phone
 datagma,Datagma,datagma.com,marketing,alive,captcha_no_form,A CAPTCHA widget is on the removal page and no form fields or usable email were stored,recaptcha_v2,6LeqZZcpAAAAAJmvzEDKV--ki8f4Tx5UqtvDY5tM,invisible,true,,,,
 digital-advertising-alliance-opt-out,Digital Advertising Alliance opt-out,optout.aboutads.info,marketing,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
 distribution-processing-center,Distribution Processing Center,dpcoptout.com,marketing,alive,phone,The only published channel is a phone number,hcaptcha,,checkbox,true,,,,phone
 dun-and-bradstreet-inc-submit-irm-trustarc-eu,"Dun & Bradstreet, Inc.",submit-irm.trustarc.eu,marketing,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6LeUJoQaAAAAAAAYuHIlzgY0JwxfTErqtLAzBwBD,invisible,true,,true,,web_form
 dynata,Dynata,dynata.com,marketing,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 exact-match-marketing-inc,Exact Match Marketing Inc,exactmatchmarketing.com,marketing,alive,phone,The only published channel is a phone number,,,,true,,,,phone
+findymail,Findymail,findymail.com,marketing,blocked,bot_wall,The opt-out URL returned a bot wall and a browser retry did not reveal a removal channel,,,,,,,,
 fmadata,FMAData,fmadata.com,marketing,robots_disallowed,phone,The only published channel is a phone number,,,,false,,,,phone
 fushia-media-llc,"Fushia Media, LLC.",fushiamedia.com,marketing,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
 haines-and-company-criss-cross,Haines & Company (Criss+Cross),haines.com,marketing,alive,postal,The only published channel is a mailing address,,,,,,,,postal_mail
 infofree,InfoFree,infofree.com,marketing,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",recaptcha_v3,6LcQs9QtAAAAANu0aQrO6WCOkHrE7XqRtR9sMtLS,score,true,,,info@infofree.com,email;phone
 integrated-direct-marketing-llc,"Integrated Direct Marketing, LLC",idm.us.com,marketing,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6Lcd57EZAAAAACthQMQVJEvdYhWIWJasM30n8nDy,checkbox,true,,true,,web_form;phone
+lemlist-lempire-sas,lemlist (lempire SAS),lemlist.com,marketing,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,,,,,
 lionshare-marketing-inc,"Lionshare Marketing, Inc",lionsharemarketing.com,marketing,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",recaptcha_v2,6LeNz-QUAAAAANtZ73N0xef_z4CJhmCym5Azntns,checkbox,true,,,info@lionsharemarketing.com,email;phone
 liveramp,LiveRamp,liveramp.com,marketing,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,true,,,consumercare@liveramp.com,email;phone;official_portal
 lusha-systems-inc,"Lusha Systems, Inc.",lusha.com,marketing,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v3,6LcUg_MfAAAAALvlMd6IQaTR_--Y25WjaJTdruh5,score,true,,true,,web_form;phone;official_portal
@@ -104,7 +107,7 @@ seamless-contacts-inc,"Seamless Contacts, Inc.",login.seamless.ai,marketing,robo
 sharethis,ShareThis,sharethis.com,marketing,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,true,,,access@sharethis.com,email
 speedeon-data-llc,Speedeon Data LLC,speedeondata.com,marketing,alive,phone,The only published channel is a phone number,,,,true,,,,phone
 statara-solutions-llc,Statara Solutions LLC,statara.com,marketing,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,false,,,,
-towerdata-inc,"TowerData, Inc.",towerdata.com,marketing,alive,phone,The only published channel is a phone number,recaptcha_v2,6LfiqCUUAAAAAGzo0BG2sKBIF-oZVi1_rXgUm5xn,checkbox,true,,,,phone
+towerdata-inc,"TowerData, Inc.",towerdata.com,marketing,alive,captcha_no_form,A CAPTCHA widget is on the removal page and no form fields or usable email were stored,recaptcha_v2,6LfiqCUUAAAAAGzo0BG2sKBIF-oZVi1_rXgUm5xn,checkbox,true,,,,
 voilanorbert,VoilaNorbert,voilanorbert.com,marketing,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,me@voilanorbert.com;support@voilanorbert.com,email
 youradchoices-canada,YourAdChoices Canada,youradchoices.ca,marketing,alive,postal,The only published channel is a mailing address,custom,6LehCgYfAAAAAF9vS8viDIaBm8ch5JdRYmW44MPp,,true,,,,postal_mail
 youradchoices-control,YourAdChoices control,youradchoices.com,marketing,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,false,,,,
@@ -125,6 +128,7 @@ barrietoday-obituaries,BarrieToday Obituaries,barrietoday.com,other,alive,no_cha
 baytoday-obituaries,BayToday Obituaries,baytoday.ca,other,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
 bb-direct-inc,BB Direct Inc,bbdirect.com,other,alive,phone_postal,Phone and a mailing address are the only channels,recaptcha_enterprise,6LeRIBAsAAAAAB92AcgONiXTbaGUjV4ZngSxgM0j,invisible,true,,,,postal_mail;phone
 bradfordtoday-obituaries,BradfordToday Obituaries,bradfordtoday.ca,other,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
+brightquery-inc,BrightQuery Inc,brightquery.com,other,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
 burlingtontoday-obituaries,BurlingtonToday Obituaries,burlingtontoday.com,other,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
 californiaengineering-org-licensedata,CaliforniaEngineering.org (LicenseData),californiaengineering.org,other,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
 californialicensing-org-licensedata,CaliforniaLicensing.org (LicenseData),californialicensing.org,other,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
@@ -261,7 +265,6 @@ tracerfy-llc,Tracerfy LLC,tracerfy.com,other,alive,captcha_form,Removal form is 
 trestle-solutions-inc,"Trestle Solutions, Inc.",trestleiq.com,other,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,false,,,,
 truthed-inc,"Truthed, Inc",truthed.com,other,blocked,bot_wall,The opt-out URL returned a bot wall and a browser retry did not reveal a removal channel,turnstile,,,false,,,,
 tunnl-llc,"Tunnl, LLC",tunnldata.com,other,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,notice@tunnldata.com,email;phone
-upcell-llc,"Upcell, LLC",upcell.io,other,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 uplead-llc,Uplead LLC,uplead.com,other,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 user-searcher,User-Searcher,user-searcher.com,other,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,support@user-searcher.com;admin@user-searcher.com,email
 verifyrecords-infopay,VerifyRecords (InfoPay),verifyrecords.com,other,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,support@verifyrecords.com,email;postal_mail;phone
@@ -287,15 +290,12 @@ americaphonebook,AmericaPhoneBook,americaphonebook.com,people-search,alive,no_ch
 ancestry,Ancestry,ancestry.com,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
 archives-com-ancestry,Archives.com (Ancestry),archives.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6LdowFQiAAAAAHzl-2ZUXBdU4BuMx1gIN76GUj78,checkbox,true,recaptcha_v2,true,,web_form;phone
 background-hawk-truthfinder,Background Hawk (TruthFinder),backgroundhawk.com,people-search,alive,captcha_no_form,A CAPTCHA widget is on the removal page and no form fields or usable email were stored,recaptcha_enterprise,6LdFxVQtAAAAAK6XNodX8W6CM56PH1xTrPGVZSqh,invisible,true,,,,
-bumper-beenverified-family,Bumper (BeenVerified family),bumper.com,people-search,alive,phone_postal,Phone and a mailing address are the only channels,recaptcha_v2,,,false,,,,postal_mail;phone
 callercenter,CallerCenter,callercenter.com,people-search,blocked,bot_wall,The opt-out URL returned a bot wall and a browser retry did not reveal a removal channel,,,,false,,,,
 canada-pages,Canada Pages,canadapages.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6LdsTDwUAAAAAJ-EC9YOGnZHYAWSOS5IHoW7GQu7,,,,true,,web_form;postal_mail
 canada411,Canada411,canada411.ca,people-search,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 canadian-who-s-who,Canadian Who's Who,canadianwhoswho.ca,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,,,,,true,info@canadianwhoswho.ca,web_form;email;phone
 checkpeople,CheckPeople,checkpeople.com,people-search,blocked,bot_wall,The opt-out URL returned a bot wall and a browser retry did not reveal a removal channel,,,,false,,,,
 classmates-com,Classmates.com,classmates.com,people-search,blocked,bot_wall,The opt-out URL returned a bot wall and a browser retry did not reveal a removal channel,,,,false,,,,
-cocofinder,CocoFinder,cocofinder.com,people-search,dead,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
-cocofinder-net,CocoFinder.net,cocofinder.net,people-search,dead,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
 confidentialphonelookup,ConfidentialPhoneLookup,confidentialphonelookup.com,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
 courtrec-com,CourtRec.com,courtrec.com,people-search,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,support@courtrec.com,email;phone
 cyberbackgroundchecks,CyberBackgroundChecks,cyberbackgroundchecks.com,people-search,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,support@cyberbackgroundchecks.com,email
@@ -335,11 +335,9 @@ magnus-poirier,Magnus Poirier,magnuspoirier.com,people-search,alive,phone,The on
 merinfo-se,Merinfo.se,merinfo.se,people-search,alive,captcha_no_form,A CAPTCHA widget is on the removal page and no form fields or usable email were stored,turnstile,,,,,,,
 mylife,MyLife,mylife.com,people-search,blocked,portal,An official privacy portal is linked and its fields were not stored,,,,false,,,,official_portal
 national-public-data,National Public Data,nationalpublicdata.com,people-search,blocked,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,false,,,support@nationalpublicdata.com,email
-neighborwho-beenverified-family,NeighborWho (BeenVerified family),neighborwho.com,people-search,alive,phone_postal,Phone and a mailing address are the only channels,turnstile,,,false,,,,postal_mail;phone
 nocallername,NoCallerName,nocallername.com,people-search,alive,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",recaptcha_v2,,,true,,,support@nocallername.com;biz@nocallername.com,email;phone
 northcarolinapublicrecords-org-truthfinder,NorthCarolinaPublicRecords.org (TruthFinder),northcarolinapublicrecords.org,people-search,dead,captcha_no_form,A CAPTCHA widget is on the removal page and no form fields or usable email were stored,recaptcha_enterprise,6LdFxVQtAAAAAK6XNodX8W6CM56PH1xTrPGVZSqh,invisible,true,,,,
 openpeoplesearch,OpenPeopleSearch,openpeoplesearch.com,people-search,dead,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",,,,true,,,info@openpeoplesearch.com,email;postal_mail
-ownerly-beenverified-family,Ownerly (BeenVerified family),ownerly.com,people-search,alive,phone_postal,Phone and a mailing address are the only channels,turnstile,,,false,,,,postal_mail;phone
 pagesblanches-fr,PagesBlanches (pagesjaunes.fr),pagesjaunes.fr,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
 paginebianche,PagineBianche,paginebianche.it,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,,,,,
 people-search-expert,People Search Expert,peoplesearchexpert.com,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
@@ -347,13 +345,12 @@ people-search-org,People-Search.org,people-search.org,people-search,alive,no_cha
 peoplebyname,PeopleByName,peoplebyname.com,people-search,blocked,phone_postal,Phone and a mailing address are the only channels,turnstile,0x4AAAAAAByeW7XuI0R40grS,,false,,,,postal_mail;phone
 peopleconnect-inc,"PeopleConnect, Inc.",peopleconnect.us,people-search,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 peoplefinders-confi-chek,PeopleFinders (Confi-Chek),peoplefinders.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,custom,,,false,,true,,web_form
-peoplelooker-beenverified,PeopleLooker (BeenVerified),peoplelooker.com,people-search,alive,phone_postal,Phone and a mailing address are the only channels,recaptcha_v2,,,false,,,,postal_mail;phone
 peoplesearchnow,PeopleSearchNow,peoplesearchnow.com,people-search,blocked,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,custom,,,false,,true,,web_form
 peoplewhiz,PeopleWhiz,peoplewhiz.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,,,false,turnstile,true,support@peoplewhiz.com,web_form;email
 peoplewhiz-network-mashpanel-com,PeopleWhiz network (mashpanel.com),mashpanel.com,people-search,dead,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,,checkbox,true,recaptcha_v2,true,,web_form
 persopo,Persopo,persopo.com,people-search,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 phone-validator,Phone Validator,phonevalidator.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,0x4AAAAAAFD124ZQCmQX8wsU,,,,true,info@phonevalidator.com,web_form;email
-phonebooks-com,PhoneBooks.com,phonebooks.com,people-search,alive,phone,The only published channel is a phone number,turnstile,,,false,,,,phone
+phonebooks-com,PhoneBooks.com,phonebooks.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,0x4AAAAAAFW-e1uZFsX_kczx,,false,,true,,web_form;phone
 privaterecords-net,PrivateRecords.net,privaterecords.net,people-search,error,fetch_error,The opt-out URL failed before a page was read,,,,false,,,,
 publicdatacheck,PublicDataCheck,publicdatacheck.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,0x4AAAAAAAgFHkiRuynTw4bF,checkbox,true,,true,,web_form;phone
 publicrecords-com-peopleconnect,PublicRecords.com (PeopleConnect),publicrecords.com,people-search,alive,phone_postal,Phone and a mailing address are the only channels,,,,false,,,,postal_mail;phone
@@ -368,9 +365,8 @@ reversephone-whitepages-affiliated,ReversePhone (Whitepages-affiliated),reversep
 reversephonelookup-intelius-peopleconnect,ReversePhoneLookup (Intelius/PeopleConnect),reversephonelookup.com,people-search,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 searchpeoplefree,SearchPeopleFree,searchpeoplefree.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,0x4AAAAAAC0RR2lieIy55Ucx,checkbox,true,,true,,web_form;phone
 searchpeoplefree-net,SearchPeopleFree.net,searchpeoplefree.net,people-search,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,false,,,,
-searchquarry,SearchQuarry,searchquarry.com,people-search,robots_disallowed,phone,The only published channel is a phone number,,,,false,,,,phone
 searchusapeople-infotracer,SearchUSAPeople (InfoTracer),searchusapeople.com,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,false,,,,
-smartbackgroundchecks,SmartBackgroundChecks,smartbackgroundchecks.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6LfrTZYeAAAAAIHiEeAsmSQCjVNoI81kuyTLrbgi,checkbox,true,,true,,web_form;phone
+smartbackgroundchecks,SmartBackgroundChecks,smartbackgroundchecks.com,people-search,blocked,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",recaptcha_v2,6LfrTZYeAAAAAIHiEeAsmSQCjVNoI81kuyTLrbgi,checkbox,true,,,support@smartbackgroundchecks.com,email;phone
 social-catfish,Social Catfish,socialcatfish.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,0x4AAAAAABBx2maaNn3YHtY1,checkbox,true,turnstile,true,,web_form;phone
 spyfly,SpyFly,spyfly.com,people-search,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,false,,,,
 thatsthem,ThatsThem,thatsthem.com,people-search,blocked,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,turnstile,,,false,,true,,web_form;phone
@@ -389,7 +385,7 @@ usa-people-search,USA-People-Search,usa-people-search.com,people-search,alive,ca
 usapeopledata-intelius,USAPeopleData (Intelius),usapeopledata.com,people-search,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,,,,false,,,,
 usaphonesbook,USAPhonesBook,usaphonesbook.com,people-search,alive,phone,The only published channel is a phone number,,,,false,,,,phone
 usatrace-peoplefinders,USATrace (PeopleFinders),usatrace.com,people-search,alive,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6Le3bhAqAAAAAAhpDNQYU__4nh6NwQbrF3VDliFx,,false,,true,research@usatrace.com,web_form;email;phone
-usphonebook,USPhoneBook,usphonebook.com,people-search,blocked,captcha_form,Removal form is behind a CAPTCHA widget and no usable removal email was found,recaptcha_v2,6LcmiZYeAAAAACEbY_tBlLChTU8LZQbQ10M0o_pk,checkbox,false,,true,customercare@usphonebook.com,web_form;email;postal_mail;phone
+usphonebook,USPhoneBook,usphonebook.com,people-search,blocked,generic_inbox,"Only a generic inbox was found, and the page does not say to use it for removal",turnstile,0x4AAAAAAGmVJ8MjGudZe-lD,checkbox,false,,,support@usphonebook.com,email;postal_mail;phone
 uswarrants-org-infotracer-form,uswarrants.org (InfoTracer form),uswarrants.org,people-search,alive,no_channel,"The page loaded and a deeper look still found no form, email, phone, postal address, or portal",,,,true,,,,
 valid-number,Valid Number,validnumber.com,people-search,robots_disallowed,robots,robots.txt disallows the client. A later read still found no removal channel,turnstile,,,false,turnstile,,,
 veripages,Veripages,veripages.com,people-search,alive,phone,The only published channel is a phone number,turnstile,0x4AAAAAAAOQnAidCw2W9q6m,,false,,,,phone

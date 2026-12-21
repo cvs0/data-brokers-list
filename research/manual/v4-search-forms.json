@@ -663,8 +663,7 @@
     "checked": "2026-10-29",
     "not_a_person_search": true,
     "kind": "contact",
-    "evidence": "rhetorik.com no longer serves its site. On 2026-10-29 (about 14:40 CST) the homepage, www.rhetorik.com and the catalog opt-out URL /do-not-sell-my-info/ all redirected to /cgi-sys/suspendedpage.cgi, a hosting page titled \"Site indisponible\" that says \"Ce site est présentement indisponible.\" No listings or forms load. No request was submitted. Earlier note (2026-10-18): The stored search form on https://rhetorik.com/request-a-demo/ is a sales, demo, newsletter, or contact form, not a search for a person: submit button \"Submit Form\", controls Updates; First Name; Last Name; Phone; Email; Message. Frame planned it as a name search and would have typed the person's name into a sales lead or contact form.",
-    "offline": true
+    "evidence": "rhetorik.com no longer serves its site. On 2026-10-29 (about 14:40 CST) the homepage, www.rhetorik.com and the catalog opt-out URL /do-not-sell-my-info/ all redirected to /cgi-sys/suspendedpage.cgi, a hosting page titled \"Site indisponible\" that says \"Ce site est présentement indisponible.\" No listings or forms load. No request was submitted. Earlier note (2026-10-18): The stored search form on https://rhetorik.com/request-a-demo/ is a sales, demo, newsletter, or contact form, not a search for a person: submit button \"Submit Form\", controls Updates; First Name; Last Name; Phone; Email; Message. Frame planned it as a name search and would have typed the person's name into a sales lead or contact form."
   },
   "ventiveiq-llc": {
     "checked": "2026-10-18",
@@ -5399,13 +5398,11 @@
   },
   "cocofinder": {
     "checked": "2026-10-26",
-    "offline": true,
     "country": "US",
     "evidence": "cocofinder.com did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.com/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
   },
   "cocofinder-net": {
     "checked": "2026-10-26",
-    "offline": true,
     "country": "US",
     "evidence": "cocofinder.net did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.net/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
   },

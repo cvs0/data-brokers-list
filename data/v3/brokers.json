@@ -1,22 +1,22 @@
 {
  "schema_version": "3.0.0",
- "checked_at": "2026-11-23T15:23:13+00:00",
+ "checked_at": "2026-12-21T15:29:10+00:00",
  "method": "Public pages only: homepage, catalog URL, and mapped privacy, contact, and legal links. robots.txt honored. No form submitted, no login, no CAPTCHA solved. A browser opened lookup homepages the static fetch never read, and catalog URLs that were blocked or failed, when robots.txt allowed the URL. Image fields are URLs, not copied files. People-search listing URLs are not stored. Null means the fetched page did not establish that fact. Every catalog id has a record.",
- "broker_count": 851,
+ "broker_count": 860,
  "counts": {
   "liveness": {
-   "alive": 691,
-   "blocked": 50,
-   "error": 21,
+   "alive": 700,
+   "blocked": 60,
+   "error": 19,
    "opt_out_missing": 1,
-   "robots_disallowed": 88
+   "robots_disallowed": 80
   },
-  "with_logo": 731,
-  "with_image": 731,
-  "with_search": 445,
-  "with_email": 398,
-  "with_captcha": 345,
-  "with_form": 168
+  "with_logo": 741,
+  "with_image": 741,
+  "with_search": 449,
+  "with_email": 411,
+  "with_captcha": 344,
+  "with_form": 173
  },
  "brokers": {
   "alaska-arrests": {
@@ -24995,9 +24995,9 @@
    "name": "TowerData, Inc.",
    "category": "marketing",
    "domain": "towerdata.com",
-   "checked_at": "2026-10-12T23:27:21+00:00",
+   "checked_at": "2026-12-21T15:27:48+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "liveness_detail": "catalog URL loaded",
    "homepage": "https://atdata.com/",
    "logo_url": "https://atdata.com/wp-content/uploads/atdata-logo-exp-col.png",
    "images": [
@@ -25104,30 +25104,24 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.towerdata.com/ccpa-form",
+    "url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
     "final_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
     "http_status": 200,
     "kinds": [
      "opt_out"
     ],
-    "channels": [
-     "phone"
-    ],
+    "channels": [],
     "emails": [],
-    "phones": [
-     "1-332-245-4415"
-    ],
+    "phones": [],
     "postal_address": null,
     "portal": null,
     "form_fields": [],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
+     "provider": null,
      "sitekey": null,
-     "pages": [
-      "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4"
-     ]
+     "pages": []
     },
     "consent_vendor": "cookiebot",
     "success_text": null,
@@ -25169,18 +25163,10 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.towerdata.com/ccpa-form",
-     "final_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
-     "status": 200,
-     "role": "catalog",
-     "title": "Privacy Web Form",
-     "liveness": "alive"
-    },
-    {
      "url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
      "final_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
      "status": 200,
-     "role": "other",
+     "role": "catalog",
      "title": "Privacy Web Form",
      "liveness": "alive"
     }
@@ -47003,9 +46989,9 @@
    "name": "IQVIA Digital Inc.",
    "category": "other",
    "domain": "iqvia.com",
-   "checked_at": "2026-10-12T23:19:54+00:00",
+   "checked_at": "2026-12-21T15:27:10+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.iqvia.com/",
    "logo_url": "https://www.iqvia.com/-/media/iqvia/iqvia-logo-white.svg?mw=300&hash=F1AF36720BFE3D652588EF9344ED481F",
    "images": [
@@ -47052,11 +47038,11 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.iqvia.com/about-us/privacy/ccpa/do-not-sell",
+    "url": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
     "final_url": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
     "http_status": 200,
     "kinds": [
-     "do_not_sell"
+     "opt_out"
     ],
     "channels": [],
     "emails": [],
@@ -47067,11 +47053,9 @@
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
+     "provider": null,
      "sitekey": null,
-     "pages": [
-      "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f"
-     ]
+     "pages": []
     },
     "consent_vendor": "onetrust",
     "success_text": null,
@@ -47100,11 +47084,11 @@
    "pages": [
     {
      "url": "https://iqvia.com/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://www.iqvia.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "Transforming Life Sciences with Data, Technology & Human Science | IQVIA",
+     "liveness": "alive"
     },
     {
      "url": "https://www.iqvia.com/",
@@ -47115,7 +47099,7 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.iqvia.com/about-us/privacy/ccpa/do-not-sell",
+     "url": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
      "final_url": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
      "status": 200,
      "role": "catalog",
@@ -54586,11 +54570,11 @@
    "name": "OWMN, Ltd.",
    "category": "other",
    "domain": "thebridgecorp.com",
-   "checked_at": "2026-10-12T23:27:20+00:00",
+   "checked_at": "2026-12-21T15:27:52+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.thebridgecorp.com/",
-   "logo_url": "https://www-stg.thebridgecorp.com/wp-content/uploads/Bridge-Logo-Blue-1.png",
+   "logo_url": "https://www.thebridgecorp.com/wp-content/themes/bridge-connect/images/bridge-logo.png",
    "images": [
     {
      "url": "https://www.thebridgecorp.com/wp-content/uploads/Icon-4.png",
@@ -54598,29 +54582,29 @@
      "source_page": "https://www.thebridgecorp.com/"
     },
     {
-     "url": "https://www.thebridgecorp.com/wp-content/uploads/LinkedIn-Social-102.png",
+     "url": "https://www.thebridgecorp.com/wp-content/uploads/Linkedin-Twitter-2022-57.png",
      "kind": "og_image",
      "source_page": "https://www.thebridgecorp.com/"
     },
     {
-     "url": "https://www.thebridgecorp.com/wp-content/uploads/Bridge-Logo-Blue-1.png",
+     "url": "https://www-fast.thebridgecorp.com/wp-content/uploads/BRIDGE_logo_square_2048_1.png",
      "kind": "json_ld",
      "source_page": "https://www.thebridgecorp.com/"
     },
     {
-     "url": "https://www-stg.thebridgecorp.com/wp-content/uploads/Bridge-Logo-Blue-1.png",
+     "url": "https://www.thebridgecorp.com/wp-content/themes/bridge-connect/images/bridge-logo.png",
      "kind": "logo",
      "source_page": "https://www.thebridgecorp.com/"
     },
     {
-     "url": "https://www.thebridgecorp.com/wp-content/uploads/Linkedin-Twitter-2022-57.png",
-     "kind": "og_image",
-     "source_page": "https://www.thebridgecorp.com/california-residents-ccpa/"
-    },
-    {
-     "url": "https://www.thebridgecorp.com/wp-content/uploads/Asset-1-12.png",
+     "url": "https://www.thebridgecorp.com/wp-content/uploads/21972-312_SOC_NonCPA.jpg",
      "kind": "og_image",
      "source_page": "https://www.thebridgecorp.com/our-approach-to-data-privacy/"
+    },
+    {
+     "url": "https://assets-production.datagrail.io/favicons/datagrail.ico",
+     "kind": "icon",
+     "source_page": "https://privacy.thebridgecorp.com"
     },
     {
      "url": "https://www.thebridgecorp.com/wp-content/uploads/LinkedIn-2024-97.png",
@@ -54687,6 +54671,7 @@
       "autocomplete": null,
       "placeholder": null,
       "options": [
+       "Please Select",
        "Agency",
        "Advertiser",
        "Publisher",
@@ -54703,6 +54688,7 @@
       "autocomplete": null,
       "placeholder": null,
       "options": [
+       "Please Select",
        "Automotive",
        "B2B",
        "CPG",
@@ -54736,6 +54722,7 @@
       "autocomplete": null,
       "placeholder": null,
       "options": [
+       "Please Select",
        "Director Operations or Digital Strategy",
        "Product Manager",
        "VP or Head of Sales",
@@ -54775,11 +54762,12 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.thebridgecorp.com/california-residents-ccpa/",
-    "final_url": "https://www.thebridgecorp.com/california-residents-ccpa/",
+    "url": "https://www.thebridgecorp.com/our-approach-to-data-privacy/",
+    "final_url": "https://www.thebridgecorp.com/our-approach-to-data-privacy/",
     "http_status": 200,
     "kinds": [
-     "opt_out"
+     "opt_out",
+     "dsar"
     ],
     "channels": [
      "web_form",
@@ -54788,14 +54776,18 @@
     ],
     "emails": [
      {
+      "email": "connect@thebridgecorp.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.thebridgecorp.com/"
+     },
+     {
       "email": "privacy@thebridgecorp.com",
       "confidence": "extracted",
-      "source_url": "https://www.thebridgecorp.com/california-residents-ccpa/"
+      "source_url": "https://www.thebridgecorp.com/privacy-policy/"
      }
     ],
     "phones": [
-     "(212) 991-5633",
-     "1 (212) 991-5633"
+     "1-855-685-8412"
     ],
     "postal_address": null,
     "portal": null,
@@ -54804,67 +54796,17 @@
       "name": "email",
       "type": "email",
       "canonical": "email",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "please_select_the_type_of_request_or_requests_you_wish_to_submit_",
-      "type": "checkbox",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "please_select_the_type_of_request_or_requests_you_wish_to_submit_",
-      "type": "checkbox",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "please_select_the_type_of_request_or_requests_you_wish_to_submit_",
-      "type": "checkbox",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "by_checking_off_the_box_below_i_hereby_declare_that_the_information_submitted_in",
-      "type": "checkbox",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "write_your_name_below",
-      "type": "text",
-      "canonical": "full_name",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "g-recaptcha-response",
-      "type": "text",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
+      "required": true,
+      "autocomplete": "email",
+      "placeholder": "you@company.com"
      }
     ],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
+     "provider": null,
      "sitekey": null,
-     "pages": [
-      "https://www.thebridgecorp.com/california-residents-ccpa/"
-     ]
+     "pages": []
     },
     "consent_vendor": null,
     "success_text": null,
@@ -54886,14 +54828,11 @@
      "US",
      "EU"
     ],
-    "authorized_agent": true,
+    "authorized_agent": null,
     "data_categories": [
      "identifiers",
      "commercial",
-     "internet_activity",
-     "employment",
-     "inferences",
-     "sensitive"
+     "internet_activity"
     ]
    },
    "pages": [
@@ -54902,7 +54841,7 @@
      "final_url": "https://www.thebridgecorp.com/",
      "status": 200,
      "role": "home",
-     "title": "Find Your Next Customer | People-Based Solutions | BRIDGE",
+     "title": "BRIDGE | Programmatic Advertising Platform, One LoginNetflixHuluYouTubeMetaTikTokSpotifyAmazon AdsGoogleLinkedInSnapchatChatGPT AdsBRIDGE",
      "liveness": "alive"
     },
     {
@@ -54910,31 +54849,31 @@
      "final_url": "https://www.thebridgecorp.com/",
      "status": 200,
      "role": "home",
-     "title": "Find Your Next Customer | People-Based Solutions | BRIDGE",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.thebridgecorp.com/california-residents-ccpa/",
-     "final_url": "https://www.thebridgecorp.com/california-residents-ccpa/",
-     "status": 200,
-     "role": "catalog",
-     "title": "California Residents: CCPA | BRIDGE",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.thebridgecorp.com/opt-out/",
-     "final_url": "https://www.thebridgecorp.com/opt-out/",
-     "status": 200,
-     "role": "opt_out",
-     "title": "Opt-Out | BRIDGE",
+     "title": "BRIDGE | Programmatic Advertising Platform, One LoginNetflixHuluYouTubeMetaTikTokSpotifyAmazon AdsGoogleLinkedInSnapchatChatGPT AdsBRIDGE",
      "liveness": "alive"
     },
     {
      "url": "https://www.thebridgecorp.com/our-approach-to-data-privacy/",
      "final_url": "https://www.thebridgecorp.com/our-approach-to-data-privacy/",
      "status": 200,
-     "role": "privacy",
+     "role": "catalog",
      "title": "Our Approach to Data Privacy | BRIDGE",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.thebridgecorp.com/california-residents-ccpa/",
+     "final_url": "https://www.thebridgecorp.com/privacy-policy/",
+     "status": 200,
+     "role": "other",
+     "title": "Privacy Policy | BRIDGE",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.thebridgecorp.com/opt-out/",
+     "final_url": "https://privacy.thebridgecorp.com",
+     "status": 200,
+     "role": "opt_out",
+     "title": "Privacy Request Center | DataGrail",
      "liveness": "alive"
     },
     {
@@ -54955,10 +54894,10 @@
     },
     {
      "url": "https://www.thebridgecorp.com/state-specific-pages/",
-     "final_url": "https://www.thebridgecorp.com/state-specific-pages/",
+     "final_url": "https://www.thebridgecorp.com/privacy-policy/",
      "status": 200,
      "role": "other",
-     "title": "State Specific Pages | BRIDGE",
+     "title": "Privacy Policy | BRIDGE",
      "liveness": "alive"
     }
    ]
@@ -59138,11 +59077,11 @@
    "name": "Rhetorik Limited",
    "category": "other",
    "domain": "rhetorik.com",
-   "checked_at": "2026-10-12T23:24:59+00:00",
+   "checked_at": "2026-12-21T15:27:36+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://rhetorik.com/",
-   "logo_url": "https://rhetorik.com/wp-content/uploads/2025/06/rhetorik-a-lightcast-company-logo.png",
+   "logo_url": "https://rhetorik.com/wp-content/uploads/2024/05/rhetorik-logo.png",
    "images": [
     {
      "url": "https://rhetorik.com/wp-content/uploads/2024/05/cropped-rhetorik-favicon-150x150.jpg",
@@ -59160,12 +59099,12 @@
      "source_page": "https://rhetorik.com/"
     },
     {
-     "url": "https://rhetorik.com/wp-content/uploads/2025/06/rhetorik-a-lightcast-company-logo-150x150.png",
+     "url": "https://rhetorik.com/wp-content/uploads/2024/05/rhetorik-logo-150x150.png",
      "kind": "json_ld",
      "source_page": "https://rhetorik.com/"
     },
     {
-     "url": "https://rhetorik.com/wp-content/uploads/2025/06/rhetorik-a-lightcast-company-logo.png",
+     "url": "https://rhetorik.com/wp-content/uploads/2024/05/rhetorik-logo.png",
      "kind": "logo",
      "source_page": "https://rhetorik.com/"
     },
@@ -66425,51 +66364,36 @@
    "name": "Upcell, LLC",
    "category": "other",
    "domain": "upcell.io",
-   "checked_at": "2026-10-12T23:27:47+00:00",
+   "checked_at": "2026-12-21T15:27:58+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.upcell.io/",
-   "logo_url": "https://framerusercontent.com/images/RkcepTiqc66x699smlD1BwAwQ.svg?width=514&height=133",
+   "logo_url": "https://framerusercontent.com/images/nUXzokemAZRpI13Va4Pd6QCpyQ.png",
    "images": [
     {
-     "url": "https://framerusercontent.com/images/T17rzcuIzWVJ9XwAwU2kLYbCjM.png",
+     "url": "https://framerusercontent.com/images/V5a0dbrfPGGpHftYr3qFgxjyl7o.png",
      "kind": "icon",
      "source_page": "https://www.upcell.io/"
     },
     {
-     "url": "https://framerusercontent.com/images/DvtaFDUxR2M1bBYS4MhSyxCcb5g.png",
+     "url": "https://framerusercontent.com/images/WZtq7eXhPtoMeXm5HBStEANR2c.png",
      "kind": "icon",
      "source_page": "https://www.upcell.io/"
     },
     {
-     "url": "https://framerusercontent.com/images/aN0fzKKuhM5nCIiNWgLGZORCvU0.png",
+     "url": "https://framerusercontent.com/images/nUXzokemAZRpI13Va4Pd6QCpyQ.png",
      "kind": "apple_touch_icon",
      "source_page": "https://www.upcell.io/"
     },
     {
-     "url": "https://framerusercontent.com/images/BnLbRpmBX6H5RVERxabkhlJwjc.jpg",
+     "url": "https://framerusercontent.com/assets/PXjPeXI3kgKOiay6D0smezrVgUk.png",
      "kind": "og_image",
      "source_page": "https://www.upcell.io/"
     },
     {
-     "url": "https://framerusercontent.com/images/eSE5oLqiisDF4K2IUT7UMZeMw8.jpg",
-     "kind": "json_ld",
-     "source_page": "https://www.upcell.io/"
-    },
-    {
-     "url": "https://framerusercontent.com/images/RkcepTiqc66x699smlD1BwAwQ.svg?width=514&height=133",
-     "kind": "logo",
-     "source_page": "https://www.upcell.io/"
-    },
-    {
-     "url": "https://framerusercontent.com/images/IFoVlFyuW4ZyNsvHB82R3H0TKPc.svg?width=514&height=133",
-     "kind": "logo",
-     "source_page": "https://www.upcell.io/"
-    },
-    {
-     "url": "https://framerusercontent.com/assets/62ixv4KbEWBwvdap1usI7D3Wic.jpg",
+     "url": "https://framerusercontent.com/images/o8Pci4giAxvC3dCGgrUNcYK1t8o.png",
      "kind": "og_image",
-     "source_page": "https://www.upcell.io/legal/privacy-policy"
+     "source_page": "https://www.upcell.io/legal/data-claim"
     }
    ],
    "theme_color": null,
@@ -66478,11 +66402,52 @@
    ],
    "legal_name": "upcell",
    "search": {
-    "available": true,
-    "method": "http_get",
-    "page_url": "https://www.upcell.io/data-claim",
-    "form_action": "https://www.upcell.io/data-claim",
-    "inputs": [
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.upcell.io/legal/data-claim",
+    "final_url": "https://www.upcell.io/legal/data-claim",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [
+     "web_form",
+     "email",
+     "phone"
+    ],
+    "emails": [
+     {
+      "email": "privacy@upcell.io",
+      "confidence": "extracted",
+      "source_url": "https://www.upcell.io/legal/privacy-policy"
+     },
+     {
+      "email": "security@upcell.io",
+      "confidence": "uncertain",
+      "source_url": "https://www.upcell.io/legal/privacy-policy"
+     },
+     {
+      "email": "legal@upcell.io",
+      "confidence": "uncertain",
+      "source_url": "https://www.upcell.io/legal/terms-of-service"
+     }
+    ],
+    "phones": [
+     "640-587-9795",
+     "113-384-4098"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
      {
       "name": "First Name",
       "type": "text",
@@ -66615,31 +66580,16 @@
       "required": false,
       "autocomplete": "one-time-code",
       "placeholder": null
+     },
+     {
+      "name": "framer-noscript",
+      "type": "text",
+      "canonical": null,
+      "required": true,
+      "autocomplete": null,
+      "placeholder": "Enable JavaScript to submit this form"
      }
     ],
-    "url_pattern": "https://www.upcell.io/data-claim?First Name={First Name}&Last Name={Last Name}&email={email}&phone number={phone number}&Request Type={Request Type}&website={website}&company={company}&message={message}",
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null
-   },
-   "removal": {
-    "url": "https://www.upcell.io/data-claim",
-    "final_url": "https://www.upcell.io/data-claim",
-    "http_status": 200,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "phone"
-    ],
-    "emails": [],
-    "phones": [
-     "+1 (415) 555-0148",
-     "+1 (415) 555-0199"
-    ],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
@@ -66671,9 +66621,10 @@
     "authorized_agent": null,
     "data_categories": [
      "identifiers",
-     "commercial",
+     "precise_location",
      "internet_activity",
-     "employment"
+     "employment",
+     "sensitive"
     ]
    },
    "pages": [
@@ -66682,7 +66633,7 @@
      "final_url": "https://www.upcell.io/",
      "status": 200,
      "role": "home",
-     "title": "upcell — One sales data platform",
+     "title": "upcell | US mobile numbers and emails by API",
      "liveness": "alive"
     },
     {
@@ -66690,14 +66641,22 @@
      "final_url": "https://www.upcell.io/",
      "status": 200,
      "role": "home",
-     "title": "upcell — One sales data platform",
+     "title": "upcell | US mobile numbers and emails by API",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.upcell.io/legal/data-claim",
+     "final_url": "https://www.upcell.io/legal/data-claim",
+     "status": 200,
+     "role": "catalog",
+     "title": "Data Rights & Removal Request | upcell",
      "liveness": "alive"
     },
     {
      "url": "https://www.upcell.io/data-claim",
-     "final_url": "https://www.upcell.io/data-claim",
+     "final_url": "https://www.upcell.io/legal/data-claim",
      "status": 200,
-     "role": "catalog",
+     "role": "other",
      "title": "Data Rights & Removal Request | upcell",
      "liveness": "alive"
     },
@@ -66706,7 +66665,7 @@
      "final_url": "https://www.upcell.io/legal/privacy-policy",
      "status": 200,
      "role": "legal",
-     "title": "Data Services and Website Privacy Policy | upcell",
+     "title": "Privacy Policy | upcell",
      "liveness": "alive"
     },
     {
@@ -66714,7 +66673,7 @@
      "final_url": "https://www.upcell.io/legal/terms-of-service",
      "status": 200,
      "role": "legal",
-     "title": "Terms of Service | upcell",
+     "title": "Terms and Conditions | upcell",
      "liveness": "alive"
     },
     {
@@ -66722,7 +66681,7 @@
      "final_url": "https://www.upcell.io/legal/subprocessors",
      "status": 200,
      "role": "legal",
-     "title": "Subprocessors | upcell",
+     "title": "Sub-processors | upcell",
      "liveness": "alive"
     },
     {
@@ -66730,15 +66689,7 @@
      "final_url": "https://www.upcell.io/legal/dpa",
      "status": 200,
      "role": "legal",
-     "title": "Data Processing Agreement | upcell",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.upcell.io/resource-hub/best-b2b-contact-database-enterprise-sales-teams",
-     "final_url": "https://www.upcell.io/resource-hub/best-b2b-contact-database-enterprise-sales-teams",
-     "status": 200,
-     "role": "other",
-     "title": "Best B2B contact database for enterprise sales teams",
+     "title": "Data Processing Addendum | upcell",
      "liveness": "alive"
     }
    ]
@@ -68726,27 +68677,12 @@
    "name": "Visual Visitor L.L.C.",
    "category": "other",
    "domain": "visualvisitor.com",
-   "checked_at": "2026-10-12T23:28:31+00:00",
+   "checked_at": "2026-12-21T15:28:05+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.visualvisitor.com/",
-   "logo_url": "https://www.visualvisitor.com/wp-content/themes/visual-visitor-blocks/assets/images/logo.svg",
+   "logo_url": "https://www.visualvisitor.com/wp-content/uploads/2026/08/vv-logo-v4.png",
    "images": [
-    {
-     "url": "https://www.visualvisitor.com/wp-content/uploads/2020/10/favicon-32x32-2.png",
-     "kind": "icon",
-     "source_page": "https://www.visualvisitor.com/"
-    },
-    {
-     "url": "https://www.visualvisitor.com/wp-content/uploads/2021/10/android-chrome-192x192-1.png",
-     "kind": "icon",
-     "source_page": "https://www.visualvisitor.com/"
-    },
-    {
-     "url": "https://www.visualvisitor.com/wp-content/uploads/2021/10/apple-touch-icon.png",
-     "kind": "apple_touch_icon",
-     "source_page": "https://www.visualvisitor.com/"
-    },
     {
      "url": "https://www.visualvisitor.com/wp-content/uploads/2024/08/android-chrome-512x512-1-120x120.png",
      "kind": "icon",
@@ -68758,7 +68694,7 @@
      "source_page": "https://www.visualvisitor.com/"
     },
     {
-     "url": "https://www.visualvisitor.com/wp-content/uploads/2023/02/2.webp",
+     "url": "https://www.visualvisitor.com/wp-content/uploads/2026/09/vv-share-homepage.jpg",
      "kind": "og_image",
      "source_page": "https://www.visualvisitor.com/"
     },
@@ -68768,34 +68704,39 @@
      "source_page": "https://www.visualvisitor.com/"
     },
     {
-     "url": "https://www.visualvisitor.com/wp-content/themes/visual-visitor-blocks/assets/images/logo.svg",
+     "url": "https://www.visualvisitor.com/wp-content/uploads/2026/08/vv-logo-v4.png",
      "kind": "logo",
      "source_page": "https://www.visualvisitor.com/"
     },
     {
-     "url": "https://www.visualvisitor.com/wp-content/plugins/wp-review-slider-pro/public/partials/imgs/capterra_small_icon.svg?id=1",
+     "url": "https://www.visualvisitor.com/wp-content/uploads/vv-speed-20261201/brand-154.webp",
      "kind": "logo",
      "source_page": "https://www.visualvisitor.com/"
     },
     {
-     "url": "https://www.visualvisitor.com/wp-content/plugins/wp-review-slider-pro/public/partials/imgs/google_small_icon.svg",
-     "kind": "logo",
-     "source_page": "https://www.visualvisitor.com/"
+     "url": "https://dsr.trustsuperset.com/favicon.ico?favicon.75b244ba.ico",
+     "kind": "icon",
+     "source_page": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491"
     },
     {
-     "url": "https://www.visualvisitor.com/wp-content/themes/visual-visitor-blocks/assets/images/logo_footer.png",
+     "url": "https://dsr.trustsuperset.com/_next/image?url=%2FSupersetLogo.png&w=384&q=75",
      "kind": "logo",
-     "source_page": "https://www.visualvisitor.com/"
-    },
-    {
-     "url": "https://www.visualvisitor.com/wp-content/uploads/2025/08/Inc.-5000-Color-Medallion-Logo.png",
-     "kind": "logo",
-     "source_page": "https://www.visualvisitor.com/"
+     "source_page": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491"
     },
     {
      "url": "https://support.visualvisitor.com/portal/api/publicImages/518563000000466070?portalId=edbsn88c1c88f8b3348a4a8601841271ed3115001f6358a2b923a79dde54604a5ab8c",
      "kind": "icon",
      "source_page": "https://support.visualvisitor.com/portal/en/kb/articles/privacy-policy"
+    },
+    {
+     "url": "https://www.visualvisitor.com/wp-content/uploads/2026/09/vv-share-whoto.jpg",
+     "kind": "og_image",
+     "source_page": "https://www.visualvisitor.com/who-to-contact/"
+    },
+    {
+     "url": "https://www.visualvisitor.com/wp-content/uploads/2026/09/vv-share-contact.jpg",
+     "kind": "og_image",
+     "source_page": "https://www.visualvisitor.com/contact/"
     }
    ],
    "theme_color": null,
@@ -68815,20 +68756,18 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.visualvisitor.com/opt-out/",
-    "final_url": "https://www.visualvisitor.com/opt-out/",
+    "url": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491",
+    "final_url": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491",
     "http_status": 200,
     "kinds": [
-     "opt_out",
-     "do_not_sell"
+     "opt_out"
     ],
     "channels": [
      "phone"
     ],
     "emails": [],
     "phones": [
-     "888-586-7730",
-     "(770) 685-6423"
+     "888-586-7730"
     ],
     "postal_address": null,
     "portal": null,
@@ -68836,7 +68775,7 @@
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v3",
+     "provider": "recaptcha_v2",
      "sitekey": "6LeCvgwcAAAAAH2vYZZ-s6JSBYmNxMHLy6Yd9ldd",
      "pages": [
       "https://www.visualvisitor.com/contact/"
@@ -68858,12 +68797,12 @@
     "automation_prohibited": null,
     "automation_clause": null,
     "residency": [
-     "US-CA",
      "US"
     ],
     "authorized_agent": null,
     "data_categories": [
      "identifiers",
+     "internet_activity",
      "employment"
     ]
    },
@@ -68873,7 +68812,7 @@
      "final_url": "https://www.visualvisitor.com/",
      "status": 200,
      "role": "home",
-     "title": "Identify Website Visitors By First, Last, Email & 37 Other Points",
+     "title": "Identify Website Visitors by Name and Email | Visual Visitor",
      "liveness": "alive"
     },
     {
@@ -68881,15 +68820,23 @@
      "final_url": "https://www.visualvisitor.com/",
      "status": 200,
      "role": "home",
-     "title": "Identify Website Visitors By First, Last, Email & 37 Other Points",
+     "title": "Identify Website Visitors by Name and Email | Visual Visitor",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491",
+     "final_url": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491",
+     "status": 200,
+     "role": "catalog",
+     "title": "DSR Form",
      "liveness": "alive"
     },
     {
      "url": "https://www.visualvisitor.com/opt-out/",
-     "final_url": "https://www.visualvisitor.com/opt-out/",
+     "final_url": "https://dsr.trustsuperset.com/?orgId=e63b34cc-a141-4aeb-80e2-62cfddc20491",
      "status": 200,
-     "role": "catalog",
-     "title": "Do Not Sell My Personal Information",
+     "role": "opt_out",
+     "title": "DSR Form",
      "liveness": "alive"
     },
     {
@@ -68905,7 +68852,7 @@
      "final_url": "https://www.visualvisitor.com/who-to-contact/",
      "status": 200,
      "role": "other",
-     "title": "B2B Database, Company Contacts Data Provider, B2B Prospecting",
+     "title": "B2B Contact Database and Data Provider | Who to Contact",
      "liveness": "alive"
     },
     {
@@ -68913,20 +68860,12 @@
      "final_url": "https://www.visualvisitor.com/contact/",
      "status": 200,
      "role": "contact",
-     "title": "Contact",
+     "title": "Contact Visual Visitor | Sales and Support",
      "liveness": "alive"
     },
     {
      "url": "https://support.visualvisitor.com/portal/en/kb/articles/services-agreement-and-terms-of-service",
      "final_url": "https://support.visualvisitor.com/portal/en/kb/articles/services-agreement-and-terms-of-service",
-     "status": 200,
-     "role": "other",
-     "title": "",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://support.visualvisitor.com/portal/en/kb/articles/what-is-a-saved-contact",
-     "final_url": "https://support.visualvisitor.com/portal/en/kb/articles/what-is-a-saved-contact",
      "status": 200,
      "role": "other",
      "title": "",
@@ -71846,9 +71785,9 @@
    "name": "BeenVerified",
    "category": "people-search",
    "domain": "beenverified.com",
-   "checked_at": "2026-10-12T23:12:05+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:26:58+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.beenverified.com/",
    "logo_url": "https://www.beenverified.com/content-assets/images/apps-page-header-logo.svg",
    "images": [
@@ -71899,9 +71838,9 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -71941,7 +71880,6 @@
      "sitekey": null,
      "pages": [
       "https://www.beenverified.com/",
-      "https://www.beenverified.com/faq/privacy/",
       "https://www.beenverified.com/contact/"
      ]
     },
@@ -71993,12 +71931,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.beenverified.com/faq/privacy/",
@@ -72048,9 +71986,9 @@
    "name": "Bumper (BeenVerified family)",
    "category": "people-search",
    "domain": "bumper.com",
-   "checked_at": "2026-10-12T23:12:34+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:26:57+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.bumper.com/",
    "logo_url": "https://www.bumper.com/content-assets/images/bumper-logo.svg",
    "images": [
@@ -72122,17 +72060,34 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
     "channels": [
+     "email",
      "postal_mail",
      "phone"
     ],
-    "emails": [],
+    "emails": [
+     {
+      "email": "support@bumper.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.bumper.com/"
+     },
+     {
+      "email": "dpo@bumper.com",
+      "confidence": "extracted",
+      "source_url": "https://www.bumper.com/privacy-policy/"
+     },
+     {
+      "email": "privacy@bumper.com",
+      "confidence": "extracted",
+      "source_url": "https://www.bumper.com/privacy-policy/"
+     }
+    ],
     "phones": [
      "1-332-225-9745",
      "+1-332-225-9745"
@@ -72143,10 +72098,9 @@
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
+     "provider": "turnstile",
      "sitekey": null,
      "pages": [
-      "https://www.bumper.com/privacy-policy/",
       "https://www.bumper.com/contact/"
      ]
     },
@@ -72195,12 +72149,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.bumper.com/privacy-policy/",
@@ -72501,39 +72455,158 @@
    "name": "CocoFinder",
    "category": "people-search",
    "domain": "cocofinder.com",
-   "checked_at": "2026-10-12T23:15:24+00:00",
-   "liveness": "error",
-   "liveness_detail": "ReadTimeout: HTTPSConnectionPool(host='cocofinder.com', port=443): Read timed out. (read timeout=18)",
+   "checked_at": "2026-12-21T15:26:52+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
    "homepage": "https://cocofinder.com/",
-   "logo_url": null,
-   "images": [],
+   "logo_url": "https://cocofinder.com/cdn/_next/static/images/logo.png",
+   "images": [
+    {
+     "url": "https://cocofinder.com/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://cocofinder.com/"
+    },
+    {
+     "url": "https://cocofinder.com/featured-images/free-people-search-and-public-records-lookup.jpg?h1=Free%20People%20Search%20and%20Public%20Records%20Lookup",
+     "kind": "og_image",
+     "source_page": "https://cocofinder.com/"
+    },
+    {
+     "url": "https://cocofinder.com/cdn/_next/static/images/logo.png",
+     "kind": "json_ld",
+     "source_page": "https://cocofinder.com/"
+    },
+    {
+     "url": "https://cocofinder.com/social/default.jpg",
+     "kind": "og_image",
+     "source_page": "https://cocofinder.com/remove-my-info"
+    }
+   ],
    "theme_color": null,
-   "languages": [],
-   "legal_name": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "CocoFinder",
    "search": {
-    "available": null,
-    "method": "unknown",
-    "page_url": null,
-    "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://cocofinder.com/",
+    "form_action": "https://cocofinder.com/",
+    "inputs": [
+     {
+      "name": "first_name",
+      "type": "text",
+      "canonical": "first_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": "First name"
+     },
+     {
+      "name": "last_name",
+      "type": "text",
+      "canonical": "last_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": "Last name"
+     },
+     {
+      "name": "state",
+      "type": "select",
+      "canonical": "region",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "options": [
+       "All 50 States",
+       "AL",
+       "AK",
+       "AZ",
+       "AR",
+       "CA",
+       "CO",
+       "CT",
+       "DE",
+       "DC",
+       "FL",
+       "GA",
+       "HI",
+       "ID",
+       "IN",
+       "IA",
+       "KS",
+       "KY",
+       "LA",
+       "ME",
+       "MD",
+       "MA",
+       "MI",
+       "MN",
+       "MS",
+       "MO",
+       "MT",
+       "NE",
+       "NV",
+       "NH",
+       "NJ",
+       "NM",
+       "NY",
+       "NC",
+       "ND",
+       "OH",
+       "OK",
+       "OR",
+       "PA",
+       "RI",
+       "SC",
+       "SD",
+       "TN",
+       "TX",
+       "UT",
+       "VT",
+       "VA",
+       "WA",
+       "WV",
+       "WI",
+       "WY"
+      ]
+     }
+    ],
+    "url_pattern": "https://cocofinder.com/?first_name={first_name}&last_name={last_name}&state={state}",
     "directory_prefixes": [],
     "paywall": null,
     "login_wall": null
    },
    "removal": {
     "url": "https://cocofinder.com/remove-my-info",
-    "final_url": null,
-    "http_status": null,
+    "final_url": "https://cocofinder.com/remove-my-info",
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
-    "channels": [],
-    "emails": [],
+    "channels": [
+     "web_form",
+     "email"
+    ],
+    "emails": [
+     {
+      "email": "support@cocofinder.com",
+      "confidence": "uncertain",
+      "source_url": "https://cocofinder.com/"
+     }
+    ],
     "phones": [],
     "postal_address": null,
     "portal": null,
-    "form_fields": [],
+    "form_fields": [
+     {
+      "name": "",
+      "type": "text",
+      "canonical": "phone",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": "Search by name or phone #"
+     }
+    ],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
@@ -72554,36 +72627,41 @@
    "legal": {
     "privacy_policy_url": null,
     "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
+    "automation_prohibited": true,
+    "automation_clause": "We do not scrape private accounts, paid databases that prohibit republication, or social media content that is set to private by its owner.",
+    "residency": [
+     "US"
+    ],
     "authorized_agent": null,
-    "data_categories": []
+    "data_categories": [
+     "identifiers",
+     "employment"
+    ]
    },
    "pages": [
     {
      "url": "https://cocofinder.com/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "CocoFinder: Free People Search, Public Records & Phone Lookup",
+     "liveness": "alive"
     },
     {
      "url": "https://www.cocofinder.com/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "CocoFinder: Free People Search, Public Records & Phone Lookup",
+     "liveness": "alive"
     },
     {
      "url": "https://cocofinder.com/remove-my-info",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/remove-my-info",
+     "status": 200,
      "role": "catalog",
-     "title": "",
-     "liveness": "error"
+     "title": "CocoFinder Opt Out: Remove My Information",
+     "liveness": "alive"
     }
    ]
   },
@@ -72593,18 +72671,41 @@
    "name": "CocoFinder.net",
    "category": "people-search",
    "domain": "cocofinder.net",
-   "checked_at": "2026-10-12T23:15:05+00:00",
-   "liveness": "error",
-   "liveness_detail": "ReadTimeout: HTTPSConnectionPool(host='cocofinder.com', port=443): Read timed out. (read timeout=18)",
-   "homepage": "https://cocofinder.net/",
-   "logo_url": null,
-   "images": [],
+   "checked_at": "2026-12-21T15:26:55+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "homepage": "https://cocofinder.com/",
+   "logo_url": "https://cocofinder.com/cdn/_next/static/images/logo.png",
+   "images": [
+    {
+     "url": "https://cocofinder.com/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://cocofinder.com/"
+    },
+    {
+     "url": "https://cocofinder.com/featured-images/free-people-search-and-public-records-lookup.jpg?h1=Free%20People%20Search%20and%20Public%20Records%20Lookup",
+     "kind": "og_image",
+     "source_page": "https://cocofinder.com/"
+    },
+    {
+     "url": "https://cocofinder.com/cdn/_next/static/images/logo.png",
+     "kind": "json_ld",
+     "source_page": "https://cocofinder.com/"
+    },
+    {
+     "url": "https://cocofinder.com/social/default.jpg",
+     "kind": "og_image",
+     "source_page": "https://cocofinder.com/remove-my-info"
+    }
+   ],
    "theme_color": null,
-   "languages": [],
-   "legal_name": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "CocoFinder",
    "search": {
-    "available": null,
-    "method": "unknown",
+    "available": false,
+    "method": "none",
     "page_url": null,
     "form_action": null,
     "inputs": [],
@@ -72615,17 +72716,28 @@
    },
    "removal": {
     "url": "https://cocofinder.net/remove-my-info",
-    "final_url": null,
-    "http_status": null,
+    "final_url": "https://cocofinder.com/remove-my-info",
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
-    "channels": [],
+    "channels": [
+     "web_form"
+    ],
     "emails": [],
     "phones": [],
     "postal_address": null,
     "portal": null,
-    "form_fields": [],
+    "form_fields": [
+     {
+      "name": "",
+      "type": "text",
+      "canonical": "phone",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": "Search by name or phone #"
+     }
+    ],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
@@ -72646,36 +72758,41 @@
    "legal": {
     "privacy_policy_url": null,
     "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
+    "automation_prohibited": true,
+    "automation_clause": "We do not scrape private accounts, paid databases that prohibit republication, or social media content that is set to private by its owner.",
+    "residency": [
+     "US"
+    ],
     "authorized_agent": null,
-    "data_categories": []
+    "data_categories": [
+     "identifiers",
+     "employment"
+    ]
    },
    "pages": [
     {
      "url": "https://cocofinder.net/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "CocoFinder: Free People Search, Public Records & Phone Lookup",
+     "liveness": "alive"
     },
     {
      "url": "https://www.cocofinder.net/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "CocoFinder: Free People Search, Public Records & Phone Lookup",
+     "liveness": "alive"
     },
     {
      "url": "https://cocofinder.net/remove-my-info",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/remove-my-info",
+     "status": 200,
      "role": "catalog",
-     "title": "",
-     "liveness": "error"
+     "title": "CocoFinder Opt Out: Remove My Information",
+     "liveness": "alive"
     }
    ]
   },
@@ -74813,9 +74930,9 @@
    "name": "FreePhoneTracer (BeenVerified form)",
    "category": "people-search",
    "domain": "freephonetracer.com",
-   "checked_at": "2026-10-12T23:17:11+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:05+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.freephonetracer.com/",
    "logo_url": "https://www.freephonetracer.com/images/ng-logo.svg",
    "images": [
@@ -74854,9 +74971,9 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -74884,8 +75001,8 @@
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -74919,12 +75036,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     }
    ]
   },
@@ -77545,9 +77662,9 @@
    "name": "NeighborWho (BeenVerified family)",
    "category": "people-search",
    "domain": "neighborwho.com",
-   "checked_at": "2026-10-12T23:21:28+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:18+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.neighborwho.com/",
    "logo_url": "https://www.neighborwho.com/content-assets/img/nw-logo-header.svg",
    "images": [
@@ -77593,17 +77710,34 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
     "channels": [
+     "email",
      "postal_mail",
      "phone"
     ],
-    "emails": [],
+    "emails": [
+     {
+      "email": "support@neighborwho.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.neighborwho.com/contact-us/"
+     },
+     {
+      "email": "dpo@neighborwho.com",
+      "confidence": "extracted",
+      "source_url": "https://www.neighborwho.com/privacy-policy/"
+     },
+     {
+      "email": "privacy@neighborwho.com",
+      "confidence": "extracted",
+      "source_url": "https://www.neighborwho.com/privacy-policy/"
+     }
+    ],
     "phones": [
      "1-866-202-7417",
      "(212) 813-3276"
@@ -77618,7 +77752,6 @@
      "sitekey": null,
      "pages": [
       "https://www.neighborwho.com/contact-us/",
-      "https://www.neighborwho.com/privacy-policy/",
       "https://www.neighborwho.com/contact-us/error/"
      ]
     },
@@ -77629,8 +77762,8 @@
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.neighborwho.com/privacy-policy/",
@@ -77667,12 +77800,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.neighborwho.com/contact-us/",
@@ -77842,9 +77975,9 @@
    "name": "NumberGuru (BeenVerified family)",
    "category": "people-search",
    "domain": "numberguru.com",
-   "checked_at": "2026-11-05T10:51:07+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:20+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.numberguru.com/",
    "logo_url": "https://frcdn.numberguru.com/assets/img/704d1c40aed1e679de625472e268b661.svg",
    "images": [
@@ -77903,9 +78036,9 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -77938,8 +78071,8 @@
     ],
     "phones": [
      "(555) 123-4567",
-     "1-866-673-9048",
-     "(212) 813-3276"
+     "(936) 241-7254",
+     "(225) 522-9936"
     ],
     "postal_address": "P.O. Box 105168 Atlanta, GA 30348-5168 Offices New York, NY Toll Free: 1-866-673-9048 Fax: (212",
     "portal": null,
@@ -77960,8 +78093,8 @@
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.numberguru.com/privacy-policy/",
@@ -77998,12 +78131,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.numberguru.com/privacy-policy/",
@@ -78353,9 +78486,9 @@
    "name": "Ownerly (BeenVerified family)",
    "category": "people-search",
    "domain": "ownerly.com",
-   "checked_at": "2026-10-12T23:22:39+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:22+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.ownerly.com/",
    "logo_url": "https://www.ownerly.com/learn-assets/images/own-2-logo.svg",
    "images": [
@@ -78401,17 +78534,34 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
     "channels": [
+     "email",
      "postal_mail",
      "phone"
     ],
-    "emails": [],
+    "emails": [
+     {
+      "email": "support@ownerly.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.ownerly.com/contact-us/"
+     },
+     {
+      "email": "dpo@ownerly.com",
+      "confidence": "extracted",
+      "source_url": "https://www.ownerly.com/privacy/"
+     },
+     {
+      "email": "privacy@ownerly.com",
+      "confidence": "extracted",
+      "source_url": "https://www.ownerly.com/privacy/"
+     }
+    ],
     "phones": [
      "1-888-212-8460",
      "(212) 813-3276"
@@ -78425,8 +78575,7 @@
      "provider": "turnstile",
      "sitekey": null,
      "pages": [
-      "https://www.ownerly.com/contact-us/",
-      "https://www.ownerly.com/privacy/"
+      "https://www.ownerly.com/contact-us/"
      ]
     },
     "consent_vendor": null,
@@ -78436,8 +78585,8 @@
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.ownerly.com/privacy/",
@@ -78476,12 +78625,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.ownerly.com/contact-us/",
@@ -79478,9 +79627,9 @@
    "name": "PeopleLooker (BeenVerified)",
    "category": "people-search",
    "domain": "peoplelooker.com",
-   "checked_at": "2026-10-12T23:22:55+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:26+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.peoplelooker.com/",
    "logo_url": "https://www.peoplelooker.com/content-assets/images/pl-logo.svg",
    "images": [
@@ -79529,17 +79678,39 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
     "channels": [
+     "email",
      "postal_mail",
      "phone"
     ],
-    "emails": [],
+    "emails": [
+     {
+      "email": "support@peoplelooker.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.peoplelooker.com/privacy-policy/"
+     },
+     {
+      "email": "dpo@peoplelooker.com",
+      "confidence": "extracted",
+      "source_url": "https://www.peoplelooker.com/privacy-policy/"
+     },
+     {
+      "email": "privacy@peoplelooker.com",
+      "confidence": "extracted",
+      "source_url": "https://www.peoplelooker.com/privacy-policy/"
+     },
+     {
+      "email": "compliance@peoplelooker.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.peoplelooker.com/terms-conditions/"
+     }
+    ],
     "phones": [
      "1-800-592-7153",
      "(212) 813-3276"
@@ -79550,10 +79721,9 @@
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
+     "provider": "turnstile",
      "sitekey": null,
      "pages": [
-      "https://www.peoplelooker.com/privacy-policy/",
       "https://www.peoplelooker.com/contact/"
      ]
     },
@@ -79564,8 +79734,8 @@
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.peoplelooker.com/privacy-policy/",
@@ -79602,12 +79772,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.peoplelooker.com/privacy-policy/",
@@ -79940,9 +80110,9 @@
    "name": "PeopleSmart (BeenVerified)",
    "category": "people-search",
    "domain": "peoplesmart.com",
-   "checked_at": "2026-10-12T23:23:01+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:29+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.peoplesmart.com/",
    "logo_url": "https://www.peoplesmart.com/content-assets/images/solutions/img-ps-logo.svg",
    "images": [
@@ -80058,9 +80228,9 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.beenverified.com/app/optout/search",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.beenverified.com/svc/optout/search/",
+    "final_url": "https://www.beenverified.com/svc/optout/search/",
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -80096,10 +80266,9 @@
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
+     "provider": "turnstile",
      "sitekey": null,
      "pages": [
-      "https://www.peoplesmart.com/privacy-policy/",
       "https://www.peoplesmart.com/contact-us/"
      ]
     },
@@ -80110,8 +80279,8 @@
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.peoplesmart.com/privacy-policy/",
@@ -80148,12 +80317,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.beenverified.com/app/optout/search",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.beenverified.com/svc/optout/search/",
+     "final_url": "https://www.beenverified.com/svc/optout/search/",
+     "status": 403,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.peoplesmart.com/find-leads/",
@@ -83474,9 +83643,9 @@
    "name": "SearchQuarry",
    "category": "people-search",
    "domain": "searchquarry.com",
-   "checked_at": "2026-10-12T23:25:24+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-21T15:27:58+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.searchquarry.com/",
    "logo_url": "https://www.searchquarry.com/images/logo.png",
    "images": [
@@ -83522,18 +83691,31 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://members.searchquarry.com/opt-out",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.searchquarry.com/privacy-choices/",
+    "final_url": "https://www.searchquarry.com/privacy-choices/",
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
     "channels": [
+     "email",
      "phone"
     ],
-    "emails": [],
+    "emails": [
+     {
+      "email": "privacy@searchquarry.com",
+      "confidence": "extracted",
+      "source_url": "https://www.searchquarry.com/privacy-choices/"
+     },
+     {
+      "email": "support@searchquarry.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.searchquarry.com/contact/"
+     }
+    ],
     "phones": [
-     "1-800-859-7375"
+     "1-800-859-7375",
+     "(800) 859-7375"
     ],
     "postal_address": null,
     "portal": null,
@@ -83548,24 +83730,26 @@
     "consent_vendor": null,
     "success_text": null,
     "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null
+    "processing_days": 45,
+    "processing_text": "We respond within 45 days, or tell you if we need more time"
    },
    "bot_defense": {
     "vendor": null,
     "outcome": "none"
    },
    "legal": {
-    "privacy_policy_url": null,
-    "terms_url": null,
+    "privacy_policy_url": "https://www.searchquarry.com/privacy-choices/",
+    "terms_url": "https://www.searchquarry.com/terms/",
     "automation_prohibited": null,
     "automation_clause": null,
     "residency": [
      "US"
     ],
-    "authorized_agent": null,
+    "authorized_agent": true,
     "data_categories": [
      "identifiers",
+     "commercial",
+     "internet_activity",
      "employment"
     ]
    },
@@ -83587,12 +83771,12 @@
      "liveness": "alive"
     },
     {
-     "url": "https://members.searchquarry.com/opt-out",
-     "final_url": null,
-     "status": null,
+     "url": "https://www.searchquarry.com/privacy-choices/",
+     "final_url": "https://www.searchquarry.com/privacy-choices/",
+     "status": 200,
      "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Your Privacy Choices - SearchQuarry.comTwitter-color",
+     "liveness": "alive"
     },
     {
      "url": "https://www.searchquarry.com/contact/",
@@ -83612,27 +83796,27 @@
     },
     {
      "url": "https://members.searchquarry.com/privacy",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://www.searchquarry.com/privacy/",
+     "status": 200,
      "role": "privacy",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Privacy Policy - SearchQuarry.comTwitter-color",
+     "liveness": "alive"
     },
     {
      "url": "https://members.searchquarry.com/customer/help",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://members.searchquarry.com/customer/help",
+     "status": 504,
      "role": "about",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "504 Gateway Time-out",
+     "liveness": "error"
     },
     {
      "url": "https://members.searchquarry.com/terms?tab=optout",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://www.searchquarry.com/terms/",
+     "status": 200,
      "role": "legal",
-     "title": "",
-     "liveness": "robots_disallowed"
+     "title": "Terms of Service - SearchQuarry.comTwitter-color",
+     "liveness": "alive"
     }
    ]
   },
@@ -83933,9 +84117,9 @@
    "name": "SmartBackgroundChecks",
    "category": "people-search",
    "domain": "smartbackgroundchecks.com",
-   "checked_at": "2026-10-29T20:38:08+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "checked_at": "2026-12-21T15:27:45+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.smartbackgroundchecks.com/",
    "logo_url": "https://www.smartbackgroundchecks.com/images/sbc_logo_trans_white.png",
    "images": [
@@ -83975,14 +84159,14 @@
      "source_page": "https://www.smartbackgroundchecks.com/"
     },
     {
-     "url": "https://www.smartbackgroundchecks.com/images/sbc_logo_trans_dark.png",
-     "kind": "logo",
-     "source_page": "https://www.smartbackgroundchecks.com/remove"
-    },
-    {
      "url": "https://www.smartbackgroundchecks.com/images/sbc_white_logo.png",
      "kind": "logo",
      "source_page": "https://www.smartbackgroundchecks.com/do-not-sell"
+    },
+    {
+     "url": "https://www.smartbackgroundchecks.com/images/sbc_logo_trans_dark.png",
+     "kind": "logo",
+     "source_page": "https://www.smartbackgroundchecks.com/contact"
     }
    ],
    "theme_color": "#000000",
@@ -84080,18 +84264,23 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.smartbackgroundchecks.com/remove",
-    "final_url": "https://www.smartbackgroundchecks.com/remove",
-    "http_status": 200,
+    "url": "https://privacy.smartbackgroundchecks.com/optout",
+    "final_url": "https://privacy.smartbackgroundchecks.com/optout",
+    "http_status": 403,
     "kinds": [
-     "opt_out",
-     "do_not_sell"
+     "opt_out"
     ],
     "channels": [
-     "web_form",
+     "email",
      "phone"
     ],
-    "emails": [],
+    "emails": [
+     {
+      "email": "support@smartbackgroundchecks.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.smartbackgroundchecks.com/privacy"
+     }
+    ],
     "phones": [
      "800-571-0614",
      "(470) 704-4051",
@@ -84099,111 +84288,25 @@
     ],
     "postal_address": null,
     "portal": null,
-    "form_fields": [
-     {
-      "name": "name",
-      "type": "hidden",
-      "canonical": "full_name",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "requester_type",
-      "type": "select",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null,
-      "options": [
-       "subject",
-       "agent"
-      ]
-     },
-     {
-      "name": "subject_fn",
-      "type": "text",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "subject_mn",
-      "type": "text",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "subject_ln",
-      "type": "text",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "subject_email",
-      "type": "email",
-      "canonical": "email",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "agent_fn",
-      "type": "text",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "agent_ln",
-      "type": "text",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "agent_email",
-      "type": "email",
-      "canonical": "email",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "confirm_authorize",
-      "type": "checkbox",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     }
-    ],
+    "form_fields": [],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
      "provider": "recaptcha_v2",
      "sitekey": "6LfrTZYeAAAAAIHiEeAsmSQCjVNoI81kuyTLrbgi",
      "pages": [
-      "https://www.smartbackgroundchecks.com/remove",
       "https://www.smartbackgroundchecks.com/contact"
      ]
     },
     "consent_vendor": null,
-    "success_text": "ed. You will be taken to a confirmation page verifying that we have received your request and it is being processed. You will also receive a confirmation email. Please a",
+    "success_text": null,
     "suppression_not_deletion": null,
     "processing_days": null,
     "processing_text": null
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.smartbackgroundchecks.com/privacy",
@@ -84216,7 +84319,7 @@
      "US-OR",
      "US"
     ],
-    "authorized_agent": true,
+    "authorized_agent": null,
     "data_categories": [
      "identifiers",
      "commercial",
@@ -84243,12 +84346,20 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.smartbackgroundchecks.com/remove",
-     "final_url": "https://www.smartbackgroundchecks.com/remove",
-     "status": 200,
+     "url": "https://privacy.smartbackgroundchecks.com/optout",
+     "final_url": "https://privacy.smartbackgroundchecks.com/optout",
+     "status": 403,
      "role": "catalog",
-     "title": "Opt Out Process - SmartBackgroundChecks",
-     "liveness": "alive"
+     "title": "Just a moment...",
+     "liveness": "blocked"
+    },
+    {
+     "url": "https://www.smartbackgroundchecks.com/remove",
+     "final_url": "https://privacy.smartbackgroundchecks.com/optout",
+     "status": 403,
+     "role": "other",
+     "title": "Just a moment...",
+     "liveness": "blocked"
     },
     {
      "url": "https://www.smartbackgroundchecks.com/do-not-sell",
@@ -84280,14 +84391,6 @@
      "status": 200,
      "role": "legal",
      "title": "Terms of Use for the SmartBackgroundChecks site",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.smartbackgroundchecks.com/es/do-not-sell",
-     "final_url": "https://www.smartbackgroundchecks.com/es/do-not-sell",
-     "status": 200,
-     "role": "opt_out",
-     "title": "Do Not Sell or Share My Personal Information",
      "liveness": "alive"
     }
    ]
@@ -87984,11 +88087,11 @@
    "name": "USPhoneBook",
    "category": "people-search",
    "domain": "usphonebook.com",
-   "checked_at": "2026-10-12T23:27:59+00:00",
+   "checked_at": "2026-12-21T15:28:02+00:00",
    "liveness": "blocked",
    "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
    "homepage": "https://www.usphonebook.com/",
-   "logo_url": "https://www.usphonebook.com/img/main-logo-white.png",
+   "logo_url": "https://www.usphonebook.com/usphonebook/img/sherpa-logo.png",
    "images": [
     {
      "url": "https://www.usphonebook.com/apple-touch-icon.png",
@@ -88019,6 +88122,11 @@
      "url": "https://www.usphonebook.com/img/main-logo-white.png",
      "kind": "json_ld",
      "source_page": "https://www.usphonebook.com/"
+    },
+    {
+     "url": "https://www.usphonebook.com/usphonebook/img/sherpa-logo.png",
+     "kind": "logo",
+     "source_page": "https://www.usphonebook.com/"
     }
    ],
    "theme_color": "#ffffff",
@@ -88032,14 +88140,6 @@
     "page_url": "https://www.usphonebook.com/",
     "form_action": "https://www.usphonebook.com/search",
     "inputs": [
-     {
-      "name": "_token",
-      "type": "hidden",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
      {
       "name": "searchType",
       "type": "hidden",
@@ -88072,6 +88172,7 @@
       "autocomplete": "off",
       "placeholder": null,
       "options": [
+       "State",
        "AL",
        "AK",
        "AZ",
@@ -88101,7 +88202,28 @@
        "MT",
        "NE",
        "NV",
-       "NH"
+       "NH",
+       "NJ",
+       "NM",
+       "NY",
+       "NC",
+       "ND",
+       "OH",
+       "OK",
+       "OR",
+       "PA",
+       "RI",
+       "SC",
+       "SD",
+       "TN",
+       "TX",
+       "UT",
+       "VT",
+       "VA",
+       "WA",
+       "WV",
+       "WI",
+       "WY"
       ]
      }
     ],
@@ -88114,134 +88236,51 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.usphonebook.com/opt-out",
+    "url": "https://www.usphonebook.com/removal",
     "final_url": "https://www.usphonebook.com/removal",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
     "channels": [
-     "web_form",
      "email",
      "postal_mail",
      "phone"
     ],
     "emails": [
      {
-      "email": "customercare@usphonebook.com",
+      "email": "support@usphonebook.com",
       "confidence": "uncertain",
-      "source_url": "https://www.usphonebook.com/removal"
+      "source_url": "https://www.usphonebook.com/privacy"
      }
     ],
     "phones": [
      "(555) 123-4890",
-     "(555) 122-4557",
-     "(555) 555-1234"
+     "888-747-4095",
+     "(469) 983-2441"
     ],
     "postal_address": "PO Box 660675 Dallas, TX 75266-0675 Free Reverse Phone Number Lookup Free People Lookup Free",
     "portal": null,
-    "form_fields": [
-     {
-      "name": "user-type",
-      "type": "select",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "I am:"
-     },
-     {
-      "name": "subject-firstname",
-      "type": "text",
-      "canonical": "first_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "First Name*"
-     },
-     {
-      "name": "subject-middlename",
-      "type": "text",
-      "canonical": "middle_name",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "Middle Name"
-     },
-     {
-      "name": "subject-lastname",
-      "type": "text",
-      "canonical": "last_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "Last Name*"
-     },
-     {
-      "name": "subject-email",
-      "type": "email",
-      "canonical": "email",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "Email*"
-     },
-     {
-      "name": "agent-firstname",
-      "type": "text",
-      "canonical": "first_name",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "Agent First Name*"
-     },
-     {
-      "name": "agent-lastname",
-      "type": "text",
-      "canonical": "last_name",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "Agent Last Name*"
-     },
-     {
-      "name": "agent-email",
-      "type": "email",
-      "canonical": "email",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "Agent Email*"
-     },
-     {
-      "name": "agreement",
-      "type": "checkbox",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "I authorize US Phone Book to send communications relating to my privacy request "
-     },
-     {
-      "name": "g-recaptcha-response",
-      "type": "textarea",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     }
-    ],
+    "form_fields": [],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": "recaptcha_v2",
-     "sitekey": "6LcmiZYeAAAAACEbY_tBlLChTU8LZQbQ10M0o_pk",
+     "provider": "turnstile",
+     "sitekey": "0x4AAAAAAGmVJ8MjGudZe-lD",
      "pages": [
-      "https://www.usphonebook.com/removal",
       "https://www.usphonebook.com/contact",
       "https://www.usphonebook.com/privacy-rights"
      ]
     },
     "consent_vendor": null,
-    "success_text": "ut. You will be taken to a confirmation page verifying that we have received your request and it is being processed. You will also receive a confirmation email. Please a",
+    "success_text": null,
     "suppression_not_deletion": null,
     "processing_days": null,
     "processing_text": null
    },
    "bot_defense": {
     "vendor": "cloudflare",
-    "outcome": "challenge_page"
+    "outcome": "hard_block"
    },
    "legal": {
     "privacy_policy_url": "https://www.usphonebook.com/privacy",
@@ -88280,9 +88319,9 @@
      "liveness": "alive"
     },
     {
-     "url": "https://www.usphonebook.com/opt-out",
+     "url": "https://www.usphonebook.com/removal",
      "final_url": "https://www.usphonebook.com/removal",
-     "status": 200,
+     "status": 403,
      "role": "catalog",
      "title": "Just a moment...",
      "liveness": "blocked"
@@ -126712,9 +126751,9 @@
    "name": "PhoneBooks.com",
    "category": "people-search",
    "domain": "phonebooks.com",
-   "checked_at": "2026-11-23T15:21:59+00:00",
+   "checked_at": "2026-12-21T15:27:26+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.spydialer.com/",
    "logo_url": "https://www.spydialer.com/Images/64px-Fox_News_Channel_logo.svg.png",
    "images": [
@@ -126762,6 +126801,11 @@
      "url": "https://www.spydialer.com/Images/dominion-post-logo.png",
      "kind": "logo",
      "source_page": "https://www.spydialer.com/"
+    },
+    {
+     "url": "https://www.spydialer.com/images/Spy-Dialer-Reverse-Phone-Lookup-Small-Logo.png",
+     "kind": "logo",
+     "source_page": "https://www.spydialer.com/optout"
     }
    ],
    "theme_color": null,
@@ -126781,27 +126825,109 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.phonebooks.com/",
-    "final_url": "https://www.spydialer.com/",
+    "url": "https://www.spydialer.com/optout",
+    "final_url": "https://www.spydialer.com/optout",
     "http_status": 200,
     "kinds": [
-     "opt_out"
+     "opt_out",
+     "do_not_sell"
     ],
-    "channels": [],
+    "channels": [
+     "web_form"
+    ],
     "emails": [],
     "phones": [],
     "postal_address": null,
     "portal": null,
-    "form_fields": [],
+    "form_fields": [
+     {
+      "name": "RequesterTypeSelect",
+      "type": "select",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null,
+      "options": [
+       "subject",
+       "agent"
+      ]
+     },
+     {
+      "name": "AgentFirstNameInput",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "AgentLastNameInput",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "AgentEmailInput",
+      "type": "email",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "SubjectFirstNameInput",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "SubjectMiddleNameInput",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "SubjectLastNameInput",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "SubjectEmailInput",
+      "type": "email",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "ConsentCheckbox",
+      "type": "checkbox",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     }
+    ],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": []
+     "provider": "turnstile",
+     "sitekey": "0x4AAAAAAFW-e1uZFsX_kczx",
+     "pages": [
+      "https://www.spydialer.com/optout"
+     ]
     },
     "consent_vendor": null,
-    "success_text": null,
+    "success_text": "ed. You will be taken to a confirmation page verifying that we have received your request and it is being processed. You will also receive a confirmation email. Your req",
     "suppression_not_deletion": null,
     "processing_days": null,
     "processing_text": null
@@ -126815,10 +126941,14 @@
     "terms_url": null,
     "automation_prohibited": null,
     "automation_clause": null,
-    "residency": [],
-    "authorized_agent": null,
+    "residency": [
+     "US"
+    ],
+    "authorized_agent": true,
     "data_categories": [
-     "identifiers"
+     "identifiers",
+     "internet_activity",
+     "employment"
     ]
    },
    "pages": [
@@ -126836,6 +126966,14 @@
      "status": 200,
      "role": "home",
      "title": "Free Phone Number Lookup | SpyDialer",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.spydialer.com/optout",
+     "final_url": "https://www.spydialer.com/optout",
+     "status": 200,
+     "role": "catalog",
+     "title": "Do Not Sell/Right to Opt-out | Spy Dialer",
      "liveness": "alive"
     }
    ]
@@ -143633,56 +143771,16 @@
    "name": "Fastbase",
    "category": "marketing",
    "domain": "fastbase.com",
-   "checked_at": "2026-10-12T23:16:34+00:00",
+   "checked_at": "2026-12-21T15:27:09+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
-   "homepage": "https://www.fastbase.com",
-   "logo_url": "https://www.fastbase.com/assets_leads_navigator/logos/normal/fastbase_logo.png",
+   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "homepage": "https://ai.fastbase.com/",
+   "logo_url": "https://ai.fastbase.com/ai-v3/fastbase-logo.png",
    "images": [
     {
-     "url": "https://www.fastbase.com/assets/images/favicon.png",
-     "kind": "icon",
-     "source_page": "https://www.fastbase.com"
-    },
-    {
-     "url": "https://www.fastbase.com/assets_leads_navigator/logos/normal/fastbase_logo.png",
+     "url": "https://ai.fastbase.com/ai-v3/fastbase-logo.png",
      "kind": "logo",
-     "source_page": "https://www.fastbase.com"
-    },
-    {
-     "url": "https://www.fastbase.com/assets/images/banner_fastbase_logo1.png",
-     "kind": "logo",
-     "source_page": "https://www.fastbase.com"
-    },
-    {
-     "url": "https://www.fastbase.com/frontpage/assets/images/Webleads-AI-logo.png",
-     "kind": "logo",
-     "source_page": "https://www.fastbase.com"
-    },
-    {
-     "url": "https://www.fastbase.com/investors/assets/images/favicon.png",
-     "kind": "icon",
-     "source_page": "https://www.fastbase.com/privacy-policy"
-    },
-    {
-     "url": "https://www.fastbase.com/investors/assets/images/fastbase_logo.png",
-     "kind": "logo",
-     "source_page": "https://www.fastbase.com/privacy-policy"
-    },
-    {
-     "url": "https://www.fastbase.com/assets_leads_navigator/logos/fastbase_favicon.png",
-     "kind": "icon",
-     "source_page": "https://www.fastbase.com/leadsnavigator/business-contacts"
-    },
-    {
-     "url": "https://www.fastbase.com/assets_leads_navigator/images/paypal_logo_new.png",
-     "kind": "logo",
-     "source_page": "https://www.fastbase.com/businesscontacts"
-    },
-    {
-     "url": "https://www.fastbase.com/assets/images/fastbase_logo.png",
-     "kind": "logo",
-     "source_page": "https://www.fastbase.com/Terms_Condition"
+     "source_page": "https://ai.fastbase.com/"
     }
    ],
    "theme_color": null,
@@ -143691,29 +143789,49 @@
    ],
    "legal_name": null,
    "search": {
-    "available": false,
-    "method": "none",
-    "page_url": null,
-    "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://ai.fastbase.com/",
+    "form_action": "https://ai.fastbase.com/",
+    "inputs": [
+     {
+      "name": "name",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": "off",
+      "placeholder": "e.g. UK investor outreach"
+     }
+    ],
+    "url_pattern": "https://ai.fastbase.com/?name={name}",
     "directory_prefixes": [],
     "paywall": null,
     "login_wall": null
    },
    "removal": {
     "url": "https://www.fastbase.com/privacy-policy",
-    "final_url": "https://www.fastbase.com/privacy-policy",
+    "final_url": "https://ai.fastbase.com/",
     "http_status": 200,
     "kinds": [
      "opt_out"
     ],
-    "channels": [],
+    "channels": [
+     "web_form"
+    ],
     "emails": [],
     "phones": [],
     "postal_address": null,
     "portal": null,
-    "form_fields": [],
+    "form_fields": [
+     {
+      "name": "email",
+      "type": "email",
+      "canonical": "email",
+      "required": true,
+      "autocomplete": "email",
+      "placeholder": "you@company.com"
+     }
+    ],
     "csrf_field_name": null,
     "requires_profile_url": null,
     "captcha": {
@@ -143724,92 +143842,87 @@
     "consent_vendor": null,
     "success_text": null,
     "suppression_not_deletion": null,
-    "processing_days": 30,
-    "processing_text": "We will respond to your request within 30 days"
+    "processing_days": null,
+    "processing_text": null
    },
    "bot_defense": {
     "vendor": null,
     "outcome": "none"
    },
    "legal": {
-    "privacy_policy_url": "https://www.fastbase.com/privacy-policy",
-    "terms_url": "https://www.fastbase.com/Terms_Condition",
+    "privacy_policy_url": null,
+    "terms_url": null,
     "automation_prohibited": null,
     "automation_clause": null,
-    "residency": [
-     "US",
-     "EU",
-     "GB"
-    ],
+    "residency": [],
     "authorized_agent": null,
     "data_categories": [
-     "identifiers",
-     "employment"
+     "identifiers"
     ]
    },
    "pages": [
     {
      "url": "https://fastbase.com/",
-     "final_url": "https://www.fastbase.com",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "home",
-     "title": "Fastbase Intelligent Web Analytics & Lead Generation",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/",
-     "final_url": "https://www.fastbase.com/",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "home",
-     "title": "Fastbase Intelligent Web Analytics & Lead Generation",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/privacy-policy",
-     "final_url": "https://www.fastbase.com/privacy-policy",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "catalog",
-     "title": "Fastbase Privacy Policy",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/Privacy_Policy",
-     "final_url": "https://www.fastbase.com/Privacy_Policy",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "privacy",
-     "title": "Fastbase Privacy Policy",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/leadsnavigator/business-contacts",
-     "final_url": "https://www.fastbase.com/leadsnavigator/business-contacts",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "other",
-     "title": "Fastbase Leads Navigator® - Online Lead generation",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/businesscontacts",
-     "final_url": "https://www.fastbase.com/businesscontacts",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "other",
-     "title": "Fastbase business contacts index",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/legal_disclaimer/Legal-Disclaimer.pdf",
-     "final_url": "https://www.fastbase.com/legal_disclaimer/Legal-Disclaimer.pdf",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "legal",
-     "title": "",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     },
     {
      "url": "https://www.fastbase.com/Terms_Condition",
-     "final_url": "https://www.fastbase.com/Terms_Condition",
+     "final_url": "https://ai.fastbase.com/",
      "status": 200,
      "role": "legal",
-     "title": "Terms And Condition",
+     "title": "Fastbase AI Search · Find your next business opportunity",
      "liveness": "alive"
     }
    ]
@@ -147815,7 +147928,7 @@
    "name": "PhoneNumbers.org",
    "category": "people-search",
    "domain": "phonenumbers.org",
-   "checked_at": "2026-11-05T10:50:02+00:00",
+   "checked_at": "2026-12-21T15:27:36+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://phonenumbers.org/",
@@ -158625,14 +158738,14 @@
    "name": "Coopérative funéraire de l'Estrie",
    "category": "other",
    "domain": "coopfuneraireestrie.com",
-   "checked_at": "2026-11-02T09:57:08+00:00",
+   "checked_at": "2026-12-21T15:27:00+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "liveness_detail": "catalog URL loaded",
    "homepage": "https://coopfuneraireestrie.com/en",
    "logo_url": "https://coopfuneraireestrie.com/web/image/129696-f5546446/logos%20Espace%20Famille-VF-header.webp",
    "images": [
     {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/favicon?unique=5c24a20",
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/favicon?unique=c59b2d1",
      "kind": "apple_touch_icon",
      "source_page": "https://coopfuneraireestrie.com/en"
     },
@@ -158647,17 +158760,17 @@
      "source_page": "https://coopfuneraireestrie.com/en"
     },
     {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/Coop%C3%A9rative%20fun%C3%A9raire%20de%20l'estrie?unique=5c24a20",
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/Coop%C3%A9rative%20fun%C3%A9raire%20de%20l'estrie?unique=c59b2d1",
      "kind": "logo",
      "source_page": "https://coopfuneraireestrie.com/en"
     },
     {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo?unique=5c24a20",
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo?unique=c59b2d1",
      "kind": "og_image",
      "source_page": "https://coopfuneraireestrie.com/en/contactus"
     },
     {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/300x300?unique=5c24a20",
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/300x300?unique=c59b2d1",
      "kind": "twitter_image",
      "source_page": "https://coopfuneraireestrie.com/en/contactus"
     }
@@ -158696,7 +158809,7 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://coopfuneraireestrie.com/nous-joindre",
+    "url": "https://coopfuneraireestrie.com/en/contactus",
     "final_url": "https://coopfuneraireestrie.com/en/contactus",
     "http_status": 200,
     "kinds": [
@@ -158824,7 +158937,7 @@
      "liveness": "alive"
     },
     {
-     "url": "https://coopfuneraireestrie.com/nous-joindre",
+     "url": "https://coopfuneraireestrie.com/en/contactus",
      "final_url": "https://coopfuneraireestrie.com/en/contactus",
      "status": 200,
      "role": "catalog",
@@ -179543,6 +179656,1309 @@
      "status": 200,
      "role": "catalog",
      "title": "Phone Validator | Block Searches for Your Number",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "lemlist-lempire-sas": {
+   "schema_version": "3.0.0",
+   "id": "lemlist-lempire-sas",
+   "name": "lemlist (lempire SAS)",
+   "category": "marketing",
+   "domain": "lemlist.com",
+   "checked_at": "2026-12-21T15:27:11+00:00",
+   "liveness": "robots_disallowed",
+   "liveness_detail": "robots.txt disallows this client",
+   "homepage": "https://www.lemlist.com/",
+   "logo_url": "https://web-assets.lemlist.com/lemlist/brand/lemlist-logo.svg",
+   "images": [
+    {
+     "url": "https://www.lemlist.com/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/revamp/lemlist-og.png",
+     "kind": "og_image",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/prod/a327b952f10c989e4c701d945b21bc4f",
+     "kind": "json_ld",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/lemlist-logo.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/claude.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/hubspot.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/salesforce.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/attio.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/pipedrive.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/lemagent.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/brand/tool-logos/g2.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://web-assets.lemlist.com/lemlist/navigation/navbar/gtmclub-logo.png",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    },
+    {
+     "url": "https://www.lemlist.com/footer/lemlist-logo-light.svg",
+     "kind": "logo",
+     "source_page": "https://www.lemlist.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "lemlist",
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://app.lemlist.com/api/unsubscriptions/v1/self-service",
+    "final_url": null,
+    "http_status": null,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": []
+   },
+   "pages": [
+    {
+     "url": "https://lemlist.com/",
+     "final_url": "https://www.lemlist.com/",
+     "status": 200,
+     "role": "home",
+     "title": "The only platform you need for outbound | lemlist",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.lemlist.com/",
+     "final_url": "https://www.lemlist.com/",
+     "status": 200,
+     "role": "home",
+     "title": "The only platform you need for outbound | lemlist",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://app.lemlist.com/api/unsubscriptions/v1/self-service",
+     "final_url": null,
+     "status": null,
+     "role": "catalog",
+     "title": "",
+     "liveness": "robots_disallowed"
+    }
+   ]
+  },
+  "findymail": {
+   "schema_version": "3.0.0",
+   "id": "findymail",
+   "name": "Findymail",
+   "category": "marketing",
+   "domain": "findymail.com",
+   "checked_at": "2026-12-21T15:27:04+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "catalog URL returned a bot wall or HTTP 401/403/429/503",
+   "homepage": "https://www.findymail.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://app.findymail.com/optout",
+    "final_url": "https://app.findymail.com/optout",
+    "http_status": 403,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "hard_block"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": []
+   },
+   "pages": [
+    {
+     "url": "https://findymail.com/",
+     "final_url": "https://www.findymail.com/",
+     "status": 403,
+     "role": "home",
+     "title": "Just a moment...",
+     "liveness": "blocked"
+    },
+    {
+     "url": "https://www.findymail.com/",
+     "final_url": "https://www.findymail.com/",
+     "status": 403,
+     "role": "home",
+     "title": "Just a moment...",
+     "liveness": "blocked"
+    },
+    {
+     "url": "https://app.findymail.com/optout",
+     "final_url": "https://app.findymail.com/optout",
+     "status": 403,
+     "role": "catalog",
+     "title": "Just a moment...",
+     "liveness": "blocked"
+    }
+   ]
+  },
+  "nordic-data-resources": {
+   "schema_version": "3.0.0",
+   "id": "nordic-data-resources",
+   "name": "Nordic Data Resources",
+   "category": "marketing",
+   "domain": "nordicdataresources.com",
+   "checked_at": "2026-12-21T15:27:14+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://nordicdataresources.com/",
+   "logo_url": "https://nordicdataresources.com/images/logos/index-exchange.jpg",
+   "images": [
+    {
+     "url": "https://nordicdataresources.com/images/favicon/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/favicon-16x16.png",
+     "kind": "icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/favicon-32x32.png",
+     "kind": "icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/apple-touch-icon.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/hero-city.jpg",
+     "kind": "og_image",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/android-chrome-512x512.png",
+     "kind": "json_ld",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/index-exchange.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/openx.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/matterkind.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/adform.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/equativ.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/pubmatic.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/publicis.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/bidtheatre.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/thetradedesk.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/linkedin-logo.png",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/favicon-16x16.png",
+     "kind": "icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/favicon-32x32.png",
+     "kind": "icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/apple-touch-icon.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/index-exchange.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/openx.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/matterkind.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/adform.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    }
+   ],
+   "theme_color": "#0d3b2b",
+   "languages": [
+    "en"
+   ],
+   "legal_name": "Nordic Data Resources",
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://nordicdataresources.com/",
+    "form_action": "https://nordicdataresources.com/",
+    "inputs": [
+     {
+      "name": "firstName",
+      "type": "text",
+      "canonical": "first_name",
+      "required": false,
+      "autocomplete": "given-name",
+      "placeholder": null
+     },
+     {
+      "name": "lastName",
+      "type": "text",
+      "canonical": "last_name",
+      "required": false,
+      "autocomplete": "family-name",
+      "placeholder": null
+     },
+     {
+      "name": "company",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": "organization",
+      "placeholder": null
+     },
+     {
+      "name": "email",
+      "type": "email",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": "email",
+      "placeholder": "name@company.com"
+     },
+     {
+      "name": "consent",
+      "type": "checkbox",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     }
+    ],
+    "url_pattern": "https://nordicdataresources.com/?firstName={firstName}&lastName={lastName}&company={company}&email={email}&consent={consent}",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.nordicdataresources.com/opt-out/",
+    "final_url": "https://www.nordicdataresources.com/opt-out/",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "web_form",
+     "email"
+    ],
+    "emails": [
+     {
+      "email": "privacy@nordicdataresources.com",
+      "confidence": "extracted",
+      "source_url": "https://www.nordicdataresources.com/opt-out/"
+     }
+    ],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
+     {
+      "name": "email-input",
+      "type": "email",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": "email",
+      "placeholder": "E-mail"
+     }
+    ],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": "custom",
+     "sitekey": "0x4AAAAAAFbOpHQozsn5cxBE",
+     "pages": [
+      "https://nordicdataresources.com/",
+      "https://www.nordicdataresources.com/",
+      "https://www.nordicdataresources.com/opt-out/"
+     ]
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "EU"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "internet_activity"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://nordicdataresources.com/",
+     "final_url": "https://nordicdataresources.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Nordic Data Resources (NDR) | Audience Data for Advertising",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/",
+     "final_url": "https://www.nordicdataresources.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Nordic Data Resources (NDR) | Audience Data for Advertising",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/opt-out/",
+     "final_url": "https://www.nordicdataresources.com/opt-out/",
+     "status": 200,
+     "role": "catalog",
+     "title": "Opt Out of Data Processing — Nordic Data Resources",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "societe-com": {
+   "schema_version": "3.0.0",
+   "id": "societe-com",
+   "name": "Societe.com",
+   "category": "public-records",
+   "domain": "societe.com",
+   "checked_at": "2026-12-21T15:27:41+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.societe.com/",
+   "logo_url": "https://imgng.societe.com/img/apple-touch-icon-2023.png",
+   "images": [
+    {
+     "url": "https://www.societe.com/favicon_societe2023.ico",
+     "kind": "icon",
+     "source_page": "https://www.societe.com/"
+    },
+    {
+     "url": "https://imgng.societe.com/img/apple-touch-icon-2023.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://www.societe.com/"
+    },
+    {
+     "url": "https://imgng.societe.com/img/logo-societe-og-1200.png",
+     "kind": "og_image",
+     "source_page": "https://www.societe.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "fr"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://www.societe.com/",
+    "form_action": "https://www.societe.com/recherche",
+    "inputs": [
+     {
+      "name": "q",
+      "type": "text",
+      "canonical": "full_name",
+      "required": false,
+      "autocomplete": "off",
+      "placeholder": "Entreprise, dirigeant, SIREN..."
+     }
+    ],
+    "url_pattern": "https://www.societe.com/recherche?q={q}",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+    "final_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [
+     "email"
+    ],
+    "emails": [
+     {
+      "email": "dpo@societe.com",
+      "confidence": "extracted",
+      "source_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html"
+     }
+    ],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": []
+   },
+   "pages": [
+    {
+     "url": "https://societe.com/",
+     "final_url": "https://www.societe.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Societe.com : RCS, siret, siren, bilan, l'information gratuite sur les entreprises du Registre du Commerce des Soci�t�s (RNCS)",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.societe.com/",
+     "final_url": "https://www.societe.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Societe.com : RCS, siret, siren, bilan, l'information gratuite sur les entreprises du Registre du Commerce des Soci�t�s (RNCS)",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+     "final_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+     "status": 200,
+     "role": "catalog",
+     "title": "Societe.com : RCS, siret, siren, bilan, l'information gratuite sur les entreprises du Registre du Commerce des Soci�t�s (RNCS)",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "endole": {
+   "schema_version": "3.0.0",
+   "id": "endole",
+   "name": "Endole",
+   "category": "people-search",
+   "domain": "endole.co.uk",
+   "checked_at": "2026-12-21T15:27:03+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.endole.co.uk/",
+   "logo_url": "https://open.endole.co.uk/app_resources/www/imgs/logo.svg",
+   "images": [
+    {
+     "url": "https://open.endole.co.uk/app_resources/www/imgs/favicon-192x192.png",
+     "kind": "icon",
+     "source_page": "https://www.endole.co.uk/"
+    },
+    {
+     "url": "https://open.endole.co.uk/app_resources/www/imgs/logo.svg",
+     "kind": "logo",
+     "source_page": "https://www.endole.co.uk/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://www.endole.co.uk/",
+    "form_action": "https://open.endole.co.uk/search/",
+    "inputs": [
+     {
+      "name": "q",
+      "type": "text",
+      "canonical": "full_name",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": "Search a Company or Director"
+     }
+    ],
+    "url_pattern": "https://open.endole.co.uk/search/?q={q}",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+    "final_url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [
+     "web_form"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
+     {
+      "name": "name",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "email",
+      "type": "text",
+      "canonical": "email",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "relationship",
+      "type": "text",
+      "canonical": null,
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     }
+    ],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "EU"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://endole.co.uk/",
+     "final_url": "https://www.endole.co.uk/",
+     "status": 200,
+     "role": "home",
+     "title": "UK's Smartest Business Intelligence Platform — B2B Risk, Sales, and Marketing Insights - Endole",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.endole.co.uk/",
+     "final_url": "https://www.endole.co.uk/",
+     "status": 200,
+     "role": "home",
+     "title": "UK's Smartest Business Intelligence Platform — B2B Risk, Sales, and Marketing Insights - Endole",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+     "final_url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+     "status": 200,
+     "role": "catalog",
+     "title": "Email Opt-Out Form & Data Suppression - Help Centre - Endole",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "acronymix-llc": {
+   "schema_version": "3.0.0",
+   "id": "acronymix-llc",
+   "name": "Acronymix LLC",
+   "category": "marketing",
+   "domain": "acronymix.com",
+   "checked_at": "2026-12-21T15:26:49+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://acronymix.com/",
+   "logo_url": "https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png",
+   "images": [
+    {
+     "url": "https://stcdn.leadconnectorhq.com/funnel/icon/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://acronymix.com/"
+    },
+    {
+     "url": "https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png",
+     "kind": "json_ld",
+     "source_page": "https://acronymix.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "Acronymix",
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://acronymix.com/privacy-request",
+    "final_url": "https://acronymix.com/privacy-request",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [
+     "email",
+     "phone"
+    ],
+    "emails": [
+     {
+      "email": "privacy@acronymix.com",
+      "confidence": "extracted",
+      "source_url": "https://acronymix.com/privacy-request"
+     }
+    ],
+    "phones": [
+     "1-800-974-9474"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://acronymix.com/privacy-request",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "sensitive"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://acronymix.com/",
+     "final_url": "https://acronymix.com/",
+     "status": 200,
+     "role": "home",
+     "title": "",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.acronymix.com/",
+     "final_url": "https://acronymix.com/",
+     "status": 200,
+     "role": "home",
+     "title": "",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://acronymix.com/privacy-request",
+     "final_url": "https://acronymix.com/privacy-request",
+     "status": 200,
+     "role": "catalog",
+     "title": "",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "complete-mailing-lists": {
+   "schema_version": "3.0.0",
+   "id": "complete-mailing-lists",
+   "name": "Complete Mailing Lists",
+   "category": "marketing",
+   "domain": "completemailinglists.com",
+   "checked_at": "2026-12-21T15:26:59+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.completemailinglists.com/",
+   "logo_url": "https://www.completemailinglists.com/hs-fs/hubfs/logo.png?width=750&height=150&name=logo.png",
+   "images": [
+    {
+     "url": "https://www.completemailinglists.com/hubfs/Eric%20Woolf.png",
+     "kind": "icon",
+     "source_page": "https://www.completemailinglists.com/"
+    },
+    {
+     "url": "https://www.completemailinglists.com/hs-fs/hubfs/logo.png?width=750&height=150&name=logo.png",
+     "kind": "logo",
+     "source_page": "https://www.completemailinglists.com/"
+    },
+    {
+     "url": "https://www.completemailinglists.com/hs-fs/hubfs/imgi_1_MCNY_logo@2x.png?width=100&height=30&name=imgi_1_MCNY_logo@2x.png",
+     "kind": "logo",
+     "source_page": "https://www.completemailinglists.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.completemailinglists.com/consumer-privacy-request",
+    "final_url": "https://www.completemailinglists.com/consumer-privacy-request",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "email",
+     "phone"
+    ],
+    "emails": [
+     {
+      "email": "info@completemailinglists.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.completemailinglists.com/"
+     }
+    ],
+    "phones": [
+     "(914) 771-6640",
+     "(855) 913-0715"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.completemailinglists.com/consumer-privacy-request",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": true,
+    "data_categories": [
+     "employment"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://completemailinglists.com/",
+     "final_url": "https://www.completemailinglists.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Complete Mailing Lists - Buy Business Mailing Lists | Consumer Mailing Lists | Direct Mail Lists | Email Lists | Telemarketing Lists",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.completemailinglists.com/",
+     "final_url": "https://www.completemailinglists.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Complete Mailing Lists - Buy Business Mailing Lists | Consumer Mailing Lists | Direct Mail Lists | Email Lists | Telemarketing Lists",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.completemailinglists.com/consumer-privacy-request",
+     "final_url": "https://www.completemailinglists.com/consumer-privacy-request",
+     "status": 200,
+     "role": "catalog",
+     "title": "Complete Mailing Lists - Buy Business Mailing Lists | Consumer Mailing Lists | Direct Mail Lists | Email Lists | Telemarketing Lists",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "growthcode": {
+   "schema_version": "3.0.0",
+   "id": "growthcode",
+   "name": "GrowthCode",
+   "category": "marketing",
+   "domain": "growthcode.io",
+   "checked_at": "2026-12-21T15:27:08+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.growthcode.io/",
+   "logo_url": "https://www.growthcode.io/_next/image?url=%2Flogo-full.png&w=384&q=75",
+   "images": [
+    {
+     "url": "https://www.growthcode.io/icon.png?icon.173e8yehiae~~.png",
+     "kind": "icon",
+     "source_page": "https://www.growthcode.io/"
+    },
+    {
+     "url": "https://www.growthcode.io/apple-icon.png?apple-icon.0e3o162arrx62.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://www.growthcode.io/"
+    },
+    {
+     "url": "https://www.growthcode.io/_next/image?url=%2Flogo-full.png&w=384&q=75",
+     "kind": "logo",
+     "source_page": "https://www.growthcode.io/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.growthcode.io/do-not-sell",
+    "final_url": "https://www.growthcode.io/do-not-sell",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "email",
+     "phone"
+    ],
+    "emails": [
+     {
+      "email": "delete@growthcode.io",
+      "confidence": "extracted",
+      "source_url": "https://www.growthcode.io/do-not-sell"
+     },
+     {
+      "email": "privacy@growthcode.io",
+      "confidence": "extracted",
+      "source_url": "https://www.growthcode.io/do-not-sell"
+     }
+    ],
+    "phones": [
+     "+1 (607) 414-2633"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": 21,
+    "processing_text": "We process requests and confirm completion within 15 business days"
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "US-CA",
+     "US-TX"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "internet_activity"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://growthcode.io/",
+     "final_url": "https://www.growthcode.io/",
+     "status": 200,
+     "role": "home",
+     "title": "GrowthCode — Independent signal infrastructure for publishers, platforms, and buyers",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.growthcode.io/",
+     "final_url": "https://www.growthcode.io/",
+     "status": 200,
+     "role": "home",
+     "title": "GrowthCode — Independent signal infrastructure for publishers, platforms, and buyers",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.growthcode.io/do-not-sell",
+     "final_url": "https://www.growthcode.io/do-not-sell",
+     "status": 200,
+     "role": "catalog",
+     "title": "Do Not Sell or Share My Personal Information — GrowthCode | GrowthCode",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "brightquery-inc": {
+   "schema_version": "3.0.0",
+   "id": "brightquery-inc",
+   "name": "BrightQuery Inc",
+   "category": "other",
+   "domain": "brightquery.com",
+   "checked_at": "2026-12-21T15:26:49+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "homepage": "https://brightquery.com/",
+   "logo_url": "https://brightquery.com/logo.png",
+   "images": [
+    {
+     "url": "https://brightquery.com/assets/logo_b-Oa_g-gzM.svg",
+     "kind": "icon",
+     "source_page": "https://brightquery.com/"
+    },
+    {
+     "url": "https://brightquery.com/assets/logo_w-DLSGDkqK.svg",
+     "kind": "icon",
+     "source_page": "https://brightquery.com/"
+    },
+    {
+     "url": "https://brightquery.com/logo.png",
+     "kind": "json_ld",
+     "source_page": "https://brightquery.com/"
+    },
+    {
+     "url": "https://www.brightquery.com/assets/logo_b-Oa_g-gzM.svg",
+     "kind": "icon",
+     "source_page": "https://www.brightquery.com/"
+    },
+    {
+     "url": "https://www.brightquery.com/assets/logo_w-DLSGDkqK.svg",
+     "kind": "icon",
+     "source_page": "https://www.brightquery.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "BrightQuery",
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://brightquery.com/pages/privacy",
+    "final_url": "https://brightquery.com/pages/privacy/index.html",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://brightquery.com/pages/privacy/index.html",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": []
+   },
+   "pages": [
+    {
+     "url": "https://brightquery.com/",
+     "final_url": "https://brightquery.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Business Data APIs, Private Company, People & Location Data | BrightQuery",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.brightquery.com/",
+     "final_url": "https://www.brightquery.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Business Data APIs, Private Company, People & Location Data | BrightQuery",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://brightquery.com/pages/privacy",
+     "final_url": "https://brightquery.com/pages/privacy/index.html",
+     "status": 200,
+     "role": "catalog",
+     "title": "Business Data APIs, Private Company, People & Location Data | BrightQuery",
      "liveness": "alive"
     }
    ]
