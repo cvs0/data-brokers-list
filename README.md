@@ -1,6 +1,6 @@
 # Data broker opt-out list
 
-A catalog of **851** data broker, people-search, and consumer-reporting opt-out or privacy-request pages. Each row is a real URL, first checked on **2026-10-01**. Later rechecks are dated in the notes.
+A catalog of **860** data broker, people-search, and consumer-reporting opt-out or privacy-request pages. Each row is a real URL, first checked on **2026-10-01**. Later rechecks are dated in the notes.
 
 This is a directory of links, not a removal service. Read the [disclaimer](DISCLAIMER.md) before you use it. Pages move, forms ask for different ID, and a successful request on one site does not remove you from the rest.
 
@@ -10,7 +10,7 @@ If you only do one sitting, use these. URLs are copied from [`opt-outs.csv`](opt
 
 | Broker | Opt-out / privacy URL |
 | --- | --- |
-| BeenVerified | https://www.beenverified.com/app/optout/search |
+| BeenVerified | https://www.beenverified.com/svc/optout/search/ |
 | Spokeo | https://www.spokeo.com/optout |
 | Whitepages | https://www.whitepages.com/suppression-requests |
 | Intelius (PeopleConnect) | https://suppression.peopleconnect.us/ |
@@ -21,9 +21,9 @@ If you only do one sitting, use these. URLs are copied from [`opt-outs.csv`](opt
 | TruePeopleSearch | https://www.truepeoplesearch.com/removal |
 | FastPeopleSearch | https://www.fastpeoplesearch.com/optout |
 | PeopleFinders (Confi-Chek) | https://www.peoplefinders.com/opt-out |
-| SmartBackgroundChecks | https://www.smartbackgroundchecks.com/remove |
+| SmartBackgroundChecks | https://privacy.smartbackgroundchecks.com/optout |
 | FamilyTreeNow | https://www.familytreenow.com/optout |
-| USPhoneBook | https://www.usphonebook.com/opt-out |
+| USPhoneBook | https://www.usphonebook.com/removal |
 | Acxiom | https://www.acxiom.com/optout/ |
 | Epsilon | https://legal.epsilon.com/dsr/ |
 | LiveRamp | https://liveramp.com/privacy/my-privacy-choices/ |
@@ -54,13 +54,13 @@ Search the CSV before you send extra personal details. Notes say when a page ret
 
 | Category | File | Entries |
 | --- | --- | ---: |
-| People search | [brokers/people-search.md](brokers/people-search.md) | 237 |
+| People search | [brokers/people-search.md](brokers/people-search.md) | 179 |
 | Background checks | [brokers/background-checks.md](brokers/background-checks.md) | 69 |
-| Marketing | [brokers/marketing.md](brokers/marketing.md) | 132 |
+| Marketing | [brokers/marketing.md](brokers/marketing.md) | 138 |
 | Credit and financial | [brokers/credit-financial.md](brokers/credit-financial.md) | 18 |
-| Public records | [brokers/public-records.md](brokers/public-records.md) | 108 |
-| Other | [brokers/other.md](brokers/other.md) | 285 |
-| **Total** | [opt-outs.csv](opt-outs.csv) | **851** |
+| Public records | [brokers/public-records.md](brokers/public-records.md) | 109 |
+| Other | [brokers/other.md](brokers/other.md) | 347 |
+| **Total** | [opt-outs.csv](opt-outs.csv) | **860** |
 
 `opt-outs.csv` is the source of truth for links. The Markdown files are tables generated from it. Column definitions and the check date are in [SOURCES.md](SOURCES.md).
 
